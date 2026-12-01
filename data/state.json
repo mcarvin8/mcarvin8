@@ -1,11 +1,11 @@
 {
  "fetched": {
-  "github": "2026-11-30T13:59:26.256Z",
-  "npm": "2026-11-30T13:59:26.256Z",
-  "crates": "2026-11-30T13:59:26.256Z",
-  "oss": "2026-11-30T13:59:26.256Z",
-  "pypi": "2026-11-30T13:59:26.256Z",
-  "docker": "2026-11-30T13:59:26.256Z"
+  "github": "2026-12-01T21:32:43.397Z",
+  "npm": "2026-12-01T21:32:43.397Z",
+  "crates": "2026-12-01T21:32:43.397Z",
+  "oss": "2026-12-01T21:32:43.397Z",
+  "pypi": "2026-12-01T21:32:43.397Z",
+  "docker": "2026-12-01T21:32:43.397Z"
  },
  "github": {
   "followers": 15,
@@ -210,7 +210,7 @@
     "language": "Python"
    }
   },
-  "total": 3313,
+  "total": 3376,
   "days": [
    {
     "date": "2025-11-30",
@@ -1674,7 +1674,11 @@
    },
    {
     "date": "2026-11-30",
-    "count": 4
+    "count": 56
+   },
+   {
+    "date": "2026-12-01",
+    "count": 11
    }
   ]
  },
@@ -1682,241 +1686,241 @@
   {
    "name": "apex-code-coverage-transformer",
    "version": "5.0.1",
-   "month": 18158,
-   "year": 203284,
+   "month": 18869,
+   "year": 204086,
    "weekly": [
-    4029,
-    4460,
-    4938,
-    5552,
-    5145,
-    4271,
-    3024,
-    5320,
-    4901,
-    4610,
-    4396,
-    4015
+    4236,
+    4543,
+    5075,
+    5576,
+    5047,
+    3335,
+    3953,
+    5081,
+    5270,
+    4475,
+    4161,
+    4175
    ]
   },
   {
    "name": "sf-decomposer",
    "version": "7.18.0",
-   "month": 7016,
-   "year": 26160,
+   "month": 6982,
+   "year": 26214,
    "weekly": [
-    732,
-    150,
-    522,
-    188,
-    352,
-    248,
-    85,
-    612,
-    2366,
-    2189,
-    1028,
-    1227
-   ]
-  },
-  {
-   "name": "sf-package-combiner",
-   "version": "4.4.0",
-   "month": 1910,
-   "year": 17622,
-   "weekly": [
-    319,
-    451,
-    426,
-    495,
-    387,
-    268,
-    280,
-    337,
+    784,
+    218,
+    423,
+    223,
+    287,
     233,
-    755,
-    462,
-    438
+    280,
+    591,
+    2574,
+    1934,
+    952,
+    1328
    ]
   },
   {
    "name": "config-disassembler",
    "version": "5.0.2",
-   "month": 7769,
-   "year": 17483,
+   "month": 7748,
+   "year": 17693,
    "weekly": [
-    1162,
-    113,
-    127,
-    94,
-    286,
-    269,
-    85,
-    348,
-    2166,
-    1316,
-    2748,
-    1278
+    1209,
+    111,
+    78,
+    153,
+    231,
+    263,
+    114,
+    608,
+    1975,
+    1353,
+    2692,
+    1409
+   ]
+  },
+  {
+   "name": "sf-package-combiner",
+   "version": "4.4.0",
+   "month": 1929,
+   "year": 17651,
+   "weekly": [
+    268,
+    452,
+    456,
+    508,
+    352,
+    211,
+    352,
+    299,
+    395,
+    658,
+    418,
+    414
    ]
   },
   {
    "name": "apex-tests-git-delta",
    "version": "5.4.0",
-   "month": 697,
-   "year": 11294,
+   "month": 704,
+   "year": 11303,
    "weekly": [
-    348,
-    267,
-    174,
-    257,
-    260,
+    385,
+    256,
+    144,
+    322,
+    224,
+    137,
+    143,
+    208,
+    171,
     179,
-    115,
-    210,
-    178,
-    181,
-    156,
-    168
+    179,
+    138
    ]
   },
   {
    "name": "@mcarvin/smart-diff",
    "version": "6.9.0",
-   "month": 2338,
-   "year": 9907,
+   "month": 2377,
+   "year": 9959,
    "weekly": [
-    301,
-    88,
-    45,
-    65,
+    300,
+    80,
+    50,
     90,
-    384,
-    66,
-    158,
-    526,
-    1189,
-    385,
-    212
+    64,
+    377,
+    87,
+    327,
+    355,
+    1422,
+    151,
+    246
    ]
   },
   {
    "name": "sf-git-ai-meta-insights",
    "version": "5.8.0",
-   "month": 933,
-   "year": 6359,
+   "month": 922,
+   "year": 6362,
    "weekly": [
-    215,
-    92,
-    66,
-    39,
+    211,
+    80,
+    65,
     50,
-    432,
-    70,
-    96,
-    303,
-    250,
-    283,
-    78
+    48,
+    422,
+    77,
+    236,
+    183,
+    412,
+    103,
+    72
    ]
   },
   {
    "name": "sf-package-list",
    "version": "3.4.0",
-   "month": 784,
-   "year": 5499,
+   "month": 792,
+   "year": 5505,
    "weekly": [
-    113,
-    262,
-    172,
-    54,
-    77,
-    50,
-    41,
-    15,
-    53,
-    601,
-    37,
-    88
+    111,
+    306,
+    123,
+    56,
+    73,
+    44,
+    43,
+    16,
+    218,
+    440,
+    67,
+    60
    ]
   },
   {
    "name": "@mcarvin/gitlab-llm-kit",
    "version": "4.1.0",
-   "month": 639,
-   "year": 4807,
+   "month": 659,
+   "year": 4834,
    "weekly": [
-    268,
-    64,
-    80,
-    54,
-    61,
-    97,
-    48,
+    262,
+    60,
+    79,
+    55,
+    71,
+    83,
+    71,
+    128,
+    114,
+    228,
     144,
-    109,
-    213,
-    145,
-    147
+    148
+   ]
+  },
+  {
+   "name": "sf-flow-coverage",
+   "version": "0.13.0",
+   "month": 3353,
+   "year": 3353,
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2448,
+    905
    ]
   },
   {
    "name": "@mcarvin/3dx",
    "version": "1.5.1",
-   "month": 155,
-   "year": 2871,
+   "month": 170,
+   "year": 2886,
    "weekly": [
-    87,
-    59,
-    82,
-    41,
-    28,
-    17,
+    85,
+    50,
+    83,
+    40,
+    27,
     15,
-    26,
     23,
-    68,
-    19,
-    44
+    22,
+    21,
+    71,
+    30,
+    43
    ]
   },
   {
    "name": "sf-cat",
    "version": "2.1.2",
    "month": 97,
-   "year": 2871,
+   "year": 2870,
    "weekly": [
-    54,
-    214,
-    56,
-    23,
+    205,
+    67,
+    46,
+    30,
+    17,
     20,
+    18,
+    18,
+    25,
     24,
-    15,
-    19,
     24,
-    23,
-    27,
     19
-   ]
-  },
-  {
-   "name": "sf-flow-coverage",
-   "version": "0.9.3",
-   "month": 2814,
-   "year": 2814,
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1513,
-    1301
    ]
   }
  ],
@@ -1924,20 +1928,20 @@
   {
    "name": "config-disassembler",
    "version": "0.12.3",
-   "downloads": 2450,
-   "month": 697,
+   "downloads": 2451,
+   "month": 683,
    "weekly": [
-    221,
-    10,
+    225,
+    12,
+    15,
+    15,
     22,
-    4,
-    34,
     38,
-    2,
-    29,
-    262,
-    173,
-    241,
+    3,
+    40,
+    251,
+    174,
+    239,
     6
    ]
   },
@@ -1956,13 +1960,13 @@
     0,
     2,
     0,
-    18,
-    1,
+    19,
+    0,
     0
    ]
   }
  ],
- "today": "2026-11-30",
+ "today": "2026-12-01",
  "oss": [
   {
    "repo": "forcedotcom/source-deploy-retrieve",
@@ -1973,20 +1977,20 @@
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
     "version": "13.14.1",
-    "month": 2337505,
+    "month": 2391916,
     "weekly": [
-     697801,
-     695402,
-     750234,
-     774598,
-     794759,
-     658702,
-     537722,
-     854457,
-     701554,
-     497828,
-     547795,
-     503369
+     709374,
+     714398,
+     759584,
+     769855,
+     788716,
+     530692,
+     691291,
+     849569,
+     633682,
+     512179,
+     552394,
+     500628
     ]
    }
   },
@@ -1995,24 +1999,24 @@
    "description": "deploy and retrieve commands for sf",
    "avatar": "data:image/png;base64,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",
    "stars": 19,
-   "prs": 1,
+   "prs": 2,
    "npm": {
     "name": "@salesforce/plugin-deploy-retrieve",
     "version": "4.3.3",
-    "month": 1097671,
+    "month": 1106711,
     "weekly": [
-     419195,
-     416156,
-     453774,
-     471254,
-     491248,
-     413679,
-     342201,
-     533286,
-     383584,
-     218310,
-     231586,
-     203089
+     424573,
+     426820,
+     460783,
+     469109,
+     489632,
+     333705,
+     435951,
+     532026,
+     325633,
+     224742,
+     229665,
+     202955
     ]
    }
   },
@@ -2025,20 +2029,20 @@
    "npm": {
     "name": "sfdx-git-delta",
     "version": "6.45.1",
-    "month": 781759,
+    "month": 815669,
     "weekly": [
-     167386,
-     168025,
-     184235,
-     179514,
-     188261,
-     153630,
-     121553,
-     198164,
-     196282,
-     182394,
-     208050,
-     186298
+     167517,
+     175227,
+     186635,
+     178092,
+     185664,
+     122477,
+     158994,
+     195297,
+     190507,
+     191808,
+     207961,
+     186221
     ]
    }
   },
@@ -2051,20 +2055,20 @@
    "npm": {
     "name": "sf-git-merge-driver",
     "version": "2.2.0",
-    "month": 5112,
+    "month": 5230,
     "weekly": [
-     473,
-     262,
-     769,
-     548,
-     795,
-     545,
-     833,
-     1358,
-     1401,
-     1257,
-     1189,
-     1147
+     489,
+     254,
+     868,
+     498,
+     792,
+     430,
+     1042,
+     1470,
+     1250,
+     1267,
+     1367,
+     1007
     ]
    }
   },
@@ -2072,25 +2076,25 @@
    "repo": "hardisgroupcom/sfdx-hardis",
    "description": "French-army-knife Toolbox for Salesforce. Orchestrates base commands and assist users with interactive wizards to make much more than native Salesforce CLI + Allows you to define a complete CI/CD Pipeline and Schedule a daily Metadata backup & monitoring of your orgs + AI-enhanced org Documentation",
    "avatar": "data:image/png;base64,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",
-   "stars": 441,
+   "stars": 442,
    "prs": 13,
    "npm": {
     "name": "sfdx-hardis",
     "version": "8.28.0",
-    "month": 52143,
+    "month": 53937,
     "weekly": [
-     9034,
-     8762,
-     9530,
-     11025,
-     12837,
-     11044,
-     6239,
-     9871,
-     9459,
-     9349,
-     13752,
-     18039
+     9585,
+     8788,
+     9999,
+     11858,
+     11694,
+     9433,
+     7802,
+     9686,
+     9475,
+     10278,
+     14105,
+     18059
     ]
    }
   },
@@ -2103,20 +2107,20 @@
    "npm": {
     "name": "apextestlist",
     "version": "1.17.0",
-    "month": 7690,
+    "month": 7756,
     "weekly": [
-     1973,
-     1525,
-     1630,
-     1887,
-     2165,
-     1253,
-     1300,
-     1924,
-     1929,
-     1417,
-     1906,
-     2197
+     1930,
+     1625,
+     1774,
+     1819,
+     2011,
+     1002,
+     1597,
+     1900,
+     1876,
+     1692,
+     1841,
+     2020
     ]
    }
   }
@@ -2125,20 +2129,20 @@
   {
    "name": "sfmon",
    "version": "4.1.0",
-   "month": 444,
+   "month": 459,
    "weekly": [
-    10,
-    10,
-    2,
-    24,
-    288,
-    40,
-    11,
+    12,
     5,
-    342,
-    61,
-    19,
-    20
+    5,
+    272,
+    40,
+    37,
+    12,
+    4,
+    358,
+    53,
+    13,
+    34
    ]
   },
   {
@@ -2146,29 +2150,29 @@
    "version": "2.6.0",
    "month": 48,
    "weekly": [
-    8,
+    7,
+    5,
+    7,
+    3,
+    4,
+    13,
+    6,
+    16,
+    16,
     6,
     5,
-    4,
-    6,
-    13,
-    4,
-    9,
-    24,
-    7,
-    4,
-    7
+    6
    ]
   }
  ],
  "docker": [
   {
    "name": "mcarvin8/sfmon",
-   "pulls": 4327
+   "pulls": 4335
   },
   {
    "name": "mcarvin8/statuspage-prometheus-exporter",
-   "pulls": 5023
+   "pulls": 5031
   }
  ]
 }
