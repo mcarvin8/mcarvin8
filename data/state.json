@@ -1,19 +1,19 @@
 {
  "fetched": {
-  "github": "2026-12-09T17:00:13.052Z",
-  "npm": "2026-12-09T17:00:13.052Z",
-  "crates": "2026-12-09T17:00:13.052Z",
-  "oss": "2026-12-09T17:00:13.052Z",
-  "pypi": "2026-12-09T17:00:13.052Z",
-  "docker": "2026-12-09T17:00:13.052Z"
+  "github": "2026-12-10T18:34:03.845Z",
+  "npm": "2026-12-10T18:34:03.845Z",
+  "crates": "2026-12-10T18:34:03.845Z",
+  "oss": "2026-12-10T18:34:03.845Z",
+  "pypi": "2026-12-10T18:34:03.845Z",
+  "docker": "2026-12-10T18:34:03.845Z"
  },
  "github": {
   "followers": 15,
   "publicRepos": 39,
-  "stars": 81,
+  "stars": 82,
   "starsByRepo": {
    "sf-decomposer": 25,
-   "apex-code-coverage-transformer": 23,
+   "apex-code-coverage-transformer": 24,
    "xml-disassembler-node": 6,
    "prepare-salesforce-sandboxes": 3,
    "sf-git-ai-meta-insights": 2,
@@ -210,7 +210,7 @@
     "language": "Python"
    }
   },
-  "total": 3521,
+  "total": 3527,
   "days": [
    {
     "date": "2025-12-07",
@@ -1682,7 +1682,11 @@
    },
    {
     "date": "2026-12-09",
-    "count": 7
+    "count": 9
+   },
+   {
+    "date": "2026-12-10",
+    "count": 4
    }
   ]
  },
@@ -1690,188 +1694,188 @@
   {
    "name": "apex-code-coverage-transformer",
    "version": "5.2.0",
-   "month": 20312,
-   "year": 209499,
+   "month": 20257,
+   "year": 211211,
    "weekly": [
-    4570,
-    5184,
-    5523,
-    5111,
-    3963,
-    5043,
-    5029,
-    5002,
-    4726,
-    4168,
-    4122,
-    5467
+    4772,
+    5313,
+    5385,
+    5217,
+    4953,
+    5209,
+    4794,
+    4751,
+    4966,
+    4111,
+    4263,
+    5477
    ]
   },
   {
    "name": "sf-decomposer",
    "version": "8.2.0",
-   "month": 6894,
-   "year": 28593,
+   "month": 6716,
+   "year": 28828,
    "weekly": [
+    306,
+    376,
+    305,
+    340,
     298,
-    368,
-    273,
-    359,
-    275,
-    313,
-    747,
-    2613,
-    1958,
-    787,
-    1481,
-    2058
+    330,
+    782,
+    3257,
+    1506,
+    632,
+    1439,
+    2192
    ]
   },
   {
    "name": "config-disassembler",
    "version": "5.0.2",
-   "month": 6707,
-   "year": 18887,
+   "month": 6700,
+   "year": 18987,
    "weekly": [
+    86,
     93,
-    92,
-    160,
-    241,
-    269,
-    126,
-    812,
-    1971,
-    2596,
-    1352,
-    1573,
-    876
+    300,
+    103,
+    301,
+    119,
+    831,
+    2179,
+    3077,
+    850,
+    1429,
+    880
    ]
   },
   {
    "name": "sf-package-combiner",
    "version": "4.4.0",
-   "month": 2246,
-   "year": 18004,
+   "month": 2104,
+   "year": 18023,
    "weekly": [
-    488,
-    523,
-    463,
-    343,
-    250,
-    408,
-    275,
-    754,
-    328,
-    489,
-    290,
-    552
+    422,
+    522,
+    436,
+    312,
+    333,
+    379,
+    245,
+    775,
+    351,
+    512,
+    293,
+    512
    ]
   },
   {
    "name": "apex-tests-git-delta",
    "version": "5.4.0",
-   "month": 805,
-   "year": 11604,
+   "month": 819,
+   "year": 11685,
    "weekly": [
-    240,
-    144,
-    325,
-    222,
-    161,
-    177,
-    193,
-    183,
-    173,
-    170,
-    146,
-    266
+    217,
+    131,
+    332,
+    241,
+    189,
+    211,
+    151,
+    198,
+    164,
+    195,
+    162,
+    232
    ]
   },
   {
    "name": "@mcarvin/smart-diff",
    "version": "6.9.0",
-   "month": 2104,
-   "year": 10252,
+   "month": 2096,
+   "year": 10272,
    "weekly": [
-    61,
-    62,
+    55,
+    64,
     91,
-    49,
-    401,
-    109,
-    335,
-    341,
-    1428,
-    192,
-    195,
-    254
+    52,
+    410,
+    150,
+    310,
+    809,
+    959,
+    184,
+    215,
+    229
    ]
   },
   {
    "name": "sf-git-ai-meta-insights",
    "version": "5.8.0",
-   "month": 791,
-   "year": 6587,
+   "month": 771,
+   "year": 6595,
    "weekly": [
-    70,
-    66,
-    62,
-    36,
-    467,
-    90,
-    274,
-    142,
-    428,
-    92,
-    62,
-    172
+    48,
+    65,
+    57,
+    34,
+    486,
+    91,
+    264,
+    167,
+    403,
+    87,
+    67,
+    169
    ]
   },
   {
    "name": "sf-package-list",
    "version": "3.4.0",
-   "month": 921,
-   "year": 5671,
+   "month": 759,
+   "year": 5670,
    "weekly": [
-    307,
-    119,
-    65,
-    60,
-    51,
+    185,
+    101,
+    69,
+    53,
+    83,
+    16,
     45,
-    26,
-    555,
-    102,
-    60,
-    65,
-    177
+    565,
+    75,
+    64,
+    69,
+    170
    ]
   },
   {
    "name": "@mcarvin/gitlab-llm-kit",
    "version": "4.1.0",
-   "month": 693,
-   "year": 5029,
+   "month": 689,
+   "year": 5043,
    "weekly": [
+    61,
+    77,
     53,
-    80,
-    56,
-    67,
-    114,
-    84,
-    125,
-    110,
-    235,
-    155,
-    141,
-    144
+    68,
+    121,
+    106,
+    105,
+    120,
+    225,
+    162,
+    140,
+    137
    ]
   },
   {
    "name": "sf-flow-coverage",
    "version": "0.13.0",
-   "month": 3780,
-   "year": 3780,
+   "month": 3786,
+   "year": 3786,
    "weekly": [
     0,
     0,
@@ -1882,48 +1886,48 @@
     0,
     0,
     0,
-    2587,
-    995,
-    198
+    2637,
+    977,
+    172
    ]
   },
   {
    "name": "@mcarvin/3dx",
    "version": "1.5.1",
-   "month": 223,
-   "year": 2967,
+   "month": 225,
+   "year": 2972,
    "weekly": [
     50,
-    82,
-    54,
-    12,
-    17,
-    23,
-    22,
-    45,
+    78,
+    55,
+    11,
+    20,
+    20,
+    24,
     47,
-    34,
-    41,
+    49,
+    33,
+    40,
     75
    ]
   },
   {
    "name": "sf-cat",
    "version": "2.1.2",
-   "month": 161,
-   "year": 2955,
+   "month": 162,
+   "year": 2960,
    "weekly": [
-    53,
-    48,
-    32,
-    14,
-    19,
-    20,
+    50,
+    46,
     30,
-    16,
+    14,
+    22,
+    20,
+    27,
+    18,
     19,
-    28,
-    15,
+    27,
+    18,
     91
    ]
   }
@@ -1932,21 +1936,21 @@
   {
    "name": "config-disassembler",
    "version": "0.12.3",
-   "downloads": 2462,
-   "month": 432,
+   "downloads": 2465,
+   "month": 434,
    "weekly": [
-    13,
-    14,
-    16,
-    23,
+    22,
+    4,
+    34,
+    4,
     36,
     5,
-    63,
-    259,
-    301,
-    79,
-    10,
-    8
+    64,
+    260,
+    376,
+    6,
+    6,
+    11
    ]
   },
   {
@@ -1965,36 +1969,36 @@
     0,
     19,
     0,
-    0,
-    2
+    1,
+    1
    ]
   }
  ],
- "today": "2026-12-09",
+ "today": "2026-12-10",
  "oss": [
   {
    "repo": "forcedotcom/source-deploy-retrieve",
    "description": "JavaScript toolkit for working with Salesforce metadata.",
    "avatar": "data:image/png;base64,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",
-   "stars": 98,
+   "stars": 99,
    "prs": 1,
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
     "version": "13.16.3",
-    "month": 2311968,
+    "month": 2335178,
     "weekly": [
-     719103,
-     770064,
-     772168,
-     790569,
-     659428,
-     853307,
-     847744,
-     567893,
-     521487,
-     553825,
-     498468,
-     562977
+     727310,
+     779854,
+     772550,
+     800542,
+     814669,
+     855890,
+     837325,
+     504792,
+     538416,
+     550824,
+     506965,
+     560267
     ]
    }
   },
@@ -2007,20 +2011,20 @@
    "npm": {
     "name": "@salesforce/plugin-deploy-retrieve",
     "version": "4.4.13",
-    "month": 954201,
+    "month": 959926,
     "weekly": [
-     430172,
-     468860,
-     470952,
-     492713,
-     414038,
-     534910,
-     532005,
-     266812,
-     226938,
-     227904,
-     201273,
-     223430
+     436634,
+     473421,
+     473065,
+     499022,
+     511807,
+     535286,
+     519705,
+     216761,
+     233357,
+     222001,
+     205485,
+     223172
     ]
    }
   },
@@ -2028,25 +2032,25 @@
    "repo": "scolladon/sfdx-git-delta",
    "description": "Generate the sfdx content in source format from two git commits",
    "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAIAAADajyQQAAAkIElEQVR4nLS7CXwdZ3U3fM7zzMzdN0lXu2TJluU9cRxvWWwDdoIJDoFAgMBXthbCF5JCS0tfSgstb1qglFIKXWLeUKCFhABJCgQSsjuJYydxsOPYeJNtybK1XElXd793Zp7nvL8zmpHtQNffy1zZkuZqZs76P/9znuca9Xod/ssHESmlisUiETU1pcPhMBAACY2KqOFWXrZLu53SQdSjpVl17/0jb3vrwnhcmYACJIEmQARCAI0aNMxUxe9+/MDm1w2sWWytX2MJgSSEdklITTItoiuN+GvM2Fohoxo08pPQtdX0zLTruqlUyjRNRAxEe/WB/3XFtNaVSqVer2cy6VgsDgAagMB1q7Ojx37SZO3S+hyAlpoaGr/13aF3v3MphhoI2lAaXJKmlChcrS1pgDBPTTgf/eOXLr1k6SM/P3jPXVv7myvHxupPP5sb6Ilt2pQxDQmKFGgwskbyajN1LRp9IDSCQEDbdqempoQQyWRSCIGI/0PFiKjRaJTL5UQikUyySgACoNGoHrSnHt675xGL1KqlYZSgEUGIhx6bnK2GXnpl6pXDsyiMsAUtmXhbu2xpMQwJk5PqwKHZfQdmgUQoJNZe1vW+G5pLhZm+nsTaNc2WcKUUYCABEREiEQgCS4SXGKntVvIKgBg/H6Barc7OzkajUQ4cgFd57z9RjO9NVCwWASCbbREgAbQLAuxTtak7dWW/q/UDPzq3bVNPPFoXVujp/aXv/XD0ocenZosCdJsnxNzzCMAmaCD/73kaTISQNKcGF0Vv2tG+45qsGdLSpPZkNGo5HK2vijIEIqFDC6zM+0XiMgQpALXWU9PTrsORaRjGf0Mx13Xz+Xw8Hk+n0wCgwEG3bue/W516yKAyIdmOfOD+sze+qbsh6TNfPPqt7427ThiwGSkJYMwlRqCb5huA8hTjQCaYJZhFbPT2tExNTscT8TduW9ndWm+Jl9/51u5YTPDV3rWIiIKABBHZRGZ8S6j1PVJ2aAFCy0qtMjM9k86kL8y6/0ixRqNRKBRaWloikQj/Dq5TeakxsZMaZ7QGgezMSk3f84MpI4q7fzH9vQccwKQgEyDiKSOCoBUALvhKchwAkIYCgENQQkgAhBAbgNVYuDa4KHL9db3vubG1NWUDsUbe36MUgtOc8wKQyJUZs/XmcPw6EBJAOo4zPjEej8UjkYh3yb+v2JxWHR0dnouV0q49/R175gGpG1qQckgKINIVx/j9Tx0dXN71l186AdTpCSGAI1YGaqD3Rd6X53X+VRA4AA3v1zByFtXCkXxfp+HUZidmKulma+eXr7hytWGQ77G5/4nVYt3A87tMbDfbbpHCYkspGJ+YDIVCsViM7fGrihGR4zilUqm1tdXTCpSuNsb+VhWf8kJLkCTlcpQcO17+8a6ph56onT5dmsn3IRieuCH09REsjK+G5lBktHcCzYmgDoz+EQBbQz7d1HjXW3pu++1BU1V//tjZu+4+9NUvbLxkGUgU87p5cMJC8E0UaUJMrLTafh+MFkkGAeVyOcMwotHor1HMtm3PV+1SGpzm9nB9/MtQ/+WckdhNDMPa1fSlr595/oD99J4pZScAkKDM0oMQkCV2BSAkEeJBgnkn+LzgLw/2WFSoa5gAqLLg4DQ34e23LLrlHd2lsvjxvw1/8AP9puEEonH0e98BATWRJxJpozXS9rtGbA37TUNuctq0zFcrZtv27OxsEIHkVg/Vxz4n3GmOgrkYB3CV8mxmvOPDL718zJ3IucBvVoJgA4Awiw42QIuAHuSf51GENb8wOAmqGs4AzAbXAqJx+/v7PvP7/ZZUQhh+QAeo4OmGQoBmKdCr+qQMy2q5LZR6nQYTtTs+kROvwkBPq3YvApVTO1gb/yyqaSKlNWnFJiIgQwpDCFI4PdOYnLSRHIDyBVoBcIzVPMCY8t5y/WLOb8og05R3EhBiAloAQsG1XPS/cc/pl49qSQJJ86M1Eceyx168BGNcYY3YSKCFqR1n8quN2YcEuCiwo6PDV2yOK+Xz+Ww2axgmP9keds5+3lAl4duLg1yg4ChUHI3TFVCc9HWCxrxMF7zYnAAuMfq5Xu7NnZzTcE4rVsxLswRCe+BSBBLlqvu/v/RKpSEPH6k9s3vy6NGCbxb2D3L4sN8YSDgopSYQktzGxE6n+Lx3U+2H4lwVtixrrl5pKDZGPk31I8Lzv1KK64gX0PxPwUwVbnjf3pePFoF+VaVXHSZCmyd9HCFFPiransIMJAQVLy2bNJz1/OzfMRySn//4yjWrw70dqXiEIgkQ5Ecjx413R08zCE4zNCnMRHv/ikKdDHpEVK/XiWhOK9DVRu5ObByBC1JVc3qxoRCQBH33h+cOHikHqfIfHw4xNkiCsoAygQFQJyh6Ovj1l58JVc+N5+9m2/rKddn+BQ2Nbn7WZnaKOnjz/Ivxn3xvKgKpZqpjd0S6/pwDjetspZLNZgGUAtWYvRsqT3uPRPRYtdbnU4T4+cbdPzkbMKP/yuF4WVfQcJZg2NOzFrzlZ4ynpx2c5FfYEpmkUXSjn/rCUa0jWrjBO3zBXK5x+ecE4WQDAkMgSpCNkfrE3zBJqVQqiXhCcGknquxzCz/28IDNyZlLfo75N9VUrurRs5XgKb+pIx4P/8XO02+++dkbNi/s6gTUF+AcMywfPDgsPY95ccXOINKycEAoper1ejKZZCu4ZSd/p6QGEvM0zw5sIAwCBthO5DhkOzo49Zs6cjPVf/nh8U98/LWbt8SAS3HwxnmQ8cu/Xwz4JxZYECiJolgsZpoyAI4m3Sjdjc4YX8KcgVmnTx7mAwCFYqDFXxvu/28PBmpX3/qHDz75YpFBgpOcZTgvz1wFYo05+clXjLRkATkUY+GIQoDGKVX8OTe7DBocxuxwORfAmtUB0I7O5WhqRlnSCirSb+5gZFq6qOuOLx7Oz5qsB0MXCzdX2c5Xbb/UI+MIxyfjpcikMyCE1NAo3WVAg0sg38EzD7Mn7fNO0L/8ZfHb94wcOVyeGiu1NoeC7P0fH9gSj5hC/Dvv8vMB5Knh3NtuvOynD5/V4LdbTD0Ff7H5GQJYPgLUilxi7RnwNIpINMKesA9C9ZAXf6w++unFPuUK6JmmqyP2Wzf1XrkhvGF9eu2qzDxS/89ebfHQX9285U2re+bz5FdeKJGaMvGwVIk4XjwBwPOtmh+afGaOflLQYnhcovQEAmvPyjAPY8/NP1EIPpvMSDNqmKFIftaNxo2AW7zqQEvKEDf3kIhELnyD2dQFoq0d7G0R+c2DaePX3MR/adI7tg6OjEzdsL0bhJ6PkDkgFCypuOCWbH4UqIGI0Y+ZRUHXnwecL+W+q9jLTNI0cTXjWlaYdXd+6+Se53NmxAji4qIXAvW2ZLZduiRsGp2MSYE5+X9Y0NpueQ0jAnQmwq6qx00phP/I4B7zBxHKWJTCAhAUO/ZCJSBAe0Zzvyaxuhd6zKk9K6iE8zjqlz1GdlbQ+2sk4NnTt0/ctGPhjm1ZtwEXkL3zLxLYGTOuX9XcnTJTyahAak4mTOEjs+M2rlzS19GckQAV1+lfc4loa3E0y/dra70lqVS2lw5GPLN6bgpUI5/me1p58mEwh+DfAA0AV5cfF8RTGj4/P4/wjcbPQ4lKG9+/98yy1a0/e2ZqKl+794GTgZnPCyQQ44Z8y7qFJyYnKzaMnhz2CISxZHHXs0dHubGpVtYPDO45cloDfu+5Iz958YQwRTadmMwXfhWKhMDN6/quWJPaukkix+scXGuPabD3fODwHRn4LLiPcO0hsE9xXfLLMVuH/4pQcHnnOR4QDY9UM5nQpvXNR4/W7vz2aKGifpUorurt7m1KjxVrX/v5sYmSvby9OWbI8en8sr7uZEgikGlI1ag4RJctaP+drZd/7C3ru9PRCLPrX4ON4ZDs64hcdXk0FuGxEEnhUwYPCTiPPFMypnB3xtpxVKNfzgxV/QUix6jgq3AeZc43dJxlEAvRta9tfeVIQYeUxa2TQJ43nT8QYONA276jJ7+zd0ig8YGrl25f3jJRWnTvvuEfPPGio4jQWNAUL1ZrGxe0f/FDm5dfliWqD3Zbu/dN/uMTR+jVVoL+zuTa5fFMM/CgjWPNeyYTHhZRuxxagkGKI5QUeX/gT0iASH7qY4tRTfKdEH3aQsF4AQLSonUiZknhNqUiwrZa0umz58r58kVtmARx/dqBgyfOzFTqt2xZvW1xqtCoxkP1zYM9yZiZjMROT86893WrNyxKLsvGBwfC8YwlI+bShW2XrWh/dM/QVLF+sV7w/rcueduORCKtUUhfMt8bhChAeaIJTqzzAcje81NNgHMM/cm4RoY/TagZLOfgSitGRcldGIAIhfS1r4l+/NauSOwiIbyHUtwUr1/R+ZWbr756MH5wdOLkudJ4LXpieHjrYPLvPvGGnqboG7asHD03XSuXj5yp3nv/y9OTDTAw22p96aNb8Xw0srz97bFb37eoq1t4IeNTIdJCcbBJbjA8F/odBn8jkPyTDoqvQVTzpkccg3O4w54ToF2XdeG49mgwX8MDZ5TCADeduHjsCpi2pKVrG5e1hIXrKtCuevO2lQtW9c1O56IhMuP1LasXhgy15vJFsVCob2WnoxvIUxLOlUuXtrUkjYmi37aYQH/16auz6QJ3t1yWOEmeeWH6kuWp3/uTg5/+w+ULOsw5mRgJeQDrFSovGFkLZh9sJ65zTDlYPM4oVmU+17iU8doIB5v0jAXK1TRyrnxhTRGIm1b0diYNIChWq4poeLb+lYdObHzvnd9/6HQ8kQIKffjGFbYzteqyBZ/55lOf+MIjO+9+ZXy2LiIJEhAOyaZExC81LCO6qgYGy46a++a6jR/6g/33/3j24SdzuUnlDXCCSh0MQjBg+Epzs2X4k9Ygc5kWs3s1YyGnJ/eaHAieqkwZPaCUKC9MCUXEJEAAuc6GjctaOjJbdqyVlrlr7+jalVk0VFjAsmVtp4bGo2H1uU/syKZjqag5mZvR9TIKt+ZCrlDpzTaNTRVcdNcv637gJydveP0K5OUVFsM0IdtkHThc1QSJBM+xSXL0+XXdpxN+W6XRR3NOpPl2zfMmTzXAe5evEgHH5xsxZzMkrF6evKCc89fB4dyswqbWZLYnRiF97OTQS3teNJypcExr6QU/4dFjExrkou7wgX1H7/znx+6/b8/4ySKSzBcr5Zr7yd/aGgsJQXDdNf0NRzLPFYK4aJEgXL+y+dTZciputGVi4GeT5zcMmmDt01vTNISUBjcyfJ6/4QUjBD7PQSH8c5rHLp47tRTqY7es/MmTU67223UEWtzVahmRcNwEkA89+EImm7UwtnhRVmgUZABTbiDXHj9TjKaxr6/16qtWOo7etfdounPhzHRJgPGaNd3ZtLkik1rWH82k2jVxu+g3XgJev61r6K7hJf1NaBoskWdTHTS//riKFQWtuGc0GCAQtS3++bvDV61rXr40xPjCUwF2Dwp66XDtqSfHPvL+PtMIKhzoS5ZbKxZHDhytIqhwyLJtp1CsIWDdJZC4YnlPV2+baXHtYrczWrOBLCOcL5Q7+7oyaV45kRa8/rp1VJ+enCm3phPJmHHNlZ07dnRsuFw+tVt+7munCCAcNbvbw50t4aWXZm5+O56brG267sH7vr1xUS83JV52+aMcDis/ILmgGZw5GmqO+5WdJ6em1NLBPk4ubkHZVKDk3r2zf7Nz6F039rc2MeTwLUiETffWdy+6/TP7FYrNS/r3HjlxtlBJtbY27Bwh9fZ3IKM0k4EgWlm9zp704NIufjjXH40SoZEnqSamGltWLxgZPf3//87AoqVaK/rmd44/8lxO+ykGhiEG+hNSypOnCvGINCHCcEqEzBHQH0b6E3hQioT0PIZE8ZD507s3p+Jz9MM7h/yHCPo9N/VsWdfU0mQSNjiEWWS205u3dyTjkUefyq1NNdcq+f2jeUcLQS5HtGcZj0NrIl6g4zIHsPySbpaDaavwKTj/nZieqW1dt+jw0Om3bmsD4Uikv//S6qNH7WpFa0JDYjIjwtL81/vOrl/e1tqM4bACzWEwD3zzdRkQpGR4NPyhjVC9vUjEF7Di3Icy0hNAJKSXLbW8EZr0Sx0nNCYS6k3bkxvWJr/22RNbVnTsPZUbHhpax6Ci0Z+3MxajDCuXvvejX7Q1JyeLdqVc/Z13rOHFNSBkjCLQslqpd7SlfvzCgXeGWjAkUWO2DVvaELRgyCcE7Xz166d++uxYJmI8eu8VJjbAMLlAzVMoxUIzFPJMmKc1IqBQ5CMiv8WzEZ+esI8oIFvBKhUG4y+p29rkcaci48mmWKhUqZPrgvLWPJjYCcYe1NVyOQliemRi5nTu5uuu4tjiSaVfL5DchqM/+ZUfg2kx9eHT3jcyuNoAkcEDtRf3Fw0Xzo2X7aqYR2OWPCC+nqQ8fAOXb24w3nEmcP7wP15yAjR4hIAg0Ysib5VlvgOfy09CKQF1pUTP75/cd6CyvK9jtlx3bUVaCMnrL3w376JEKv7GG1az3Xitq8pCS8OzKGl0SKvnjk/tH8l/8srVx4+VB1clmCiwkMpHXCTHxuMni9nWlolDo2M5ZyDBpZM94KOFbyMwGPbAVfOrqSyFZ11EXrM+X62DLsAfEQXng0ZBS8OEaNg8N1t+5vDIeKlaLNa9SA5syMnqfRcaJSHjpFc2mNxp0gpJFEru8ZGp7VsXv/iL6bqK+PNlzhn0J5pELslyxb1qVRuByOWqDD4Brfc3AAQtOHMQjhVhBJqwmbjB9G7K9uKI9L5xoymC+YfvWZ/PAIRM2LIhe+pHY7aiV8ZK15Wble2gwc5kxul7mKk1SL4joahV1dCh0UhYDgy0Ahkv7D8zU6XHnjy6btXlKxZFQTX4ouBpTHVIROPq+9/Y0tERbck2Fi9uQtngJBLaL80sMwMoh2BACedQcX5Vn7Hfr+Nsdz2HFyyWX8LJN/f5G+oPvGf5vQ+frTbEodHcy2PZyyfyHQtaiPDRJw+Vq+6CBS3N2cTwmenhc/lQCMNGOB4NLehrtYTHVTXc88gxArIVvf36VhmqIVdRTyGPppHyzAu4ZKkF5Hzkw72gbM8H5PdZ2nufWIk5g7D9NBjcKPOP5+eO/qBYeqtqOqgOHmDwxchrcb5BSVVJ7HpufPmKjhdfOucQ/ujFU1sv7+nsbgYDr9m6wlV6cqI0OV3u78pcvXZACKUtkspktOQxlx4bn350/wTPdlqjzakw+nnFX+L8yNFfEuPmkrwZBzNyDjRmHT4I+XDC7vKcJggt8BtU//D1I+IE9XdlcBxzSdUalOKA8kKahIyYYtlALCrUXFREYun7HztaU3LuHqYhuzrTl63o7O7OTOZmRs5NOHVvrMcTPtSk9z53OpuxCM0P3DiQSNS1z6Hm04x9g+xb5TNyAehNsDlnuHHWAVAH3CrQQaDR66vq5ZEPfcw7gqlpMJv0cX6edPrMWm/f1vTpj1/GFwAqcjub0g8+fpjrHQotiTHDwEKhdt8P9z36s5MTY1XwO0c1NVOVoXDcsG7avuD2WxcSulz7eeDHk+jAFXxbjjM9x4f9dVpeKlUXLIxgsEARgKQhrEvJPh7w/vN/6Q8HeDTM6vt3hGBShvN/QCjcciW/flXXnoNn89X6kt708wcm2ppTV13VI1ylGXlEpil+60eu96RTXEJAa2ns2X3ymmsu33fyzCc/e1k0XGLvwDyb4P81r6RyOWSCzlV6fhec30L5iB44inkKwzW7UMjoWuYfTHT4XozpzKpYaL9Ac03gIOC3+DSnHgjhN2meo5cONr1+U0c8LErVBmm4ejDzg5/s271n1Itz4LV5UijKIOu8Hs3P1yePjrW0ZC2TliyKR0JVZjra52Lzxvfu7YcKS8GTNL8EcYjOnQ/CB4JyxCcBhBFapK1Of+koSFSOI/YhJ6LPMT0V0BDzxS2oZnzLnnb44G+1fe4Ta4B03ZYhA65b1fHDHzz3xK4R0MoF6dMA3sjGUVUsuS/sO7NxXYf09sKgkIBKGB7AYdAnnudDjBBsaEvwzjIe13Ff760eQ8Bv2Pg8tBLMBXn4CBCR0U3gry9xjPuc8kI8CapWkJ3+83z1EEFSurnxvnd2f+WOqyZKMw0h45HwlQubHnjgmX/+/kHm4DyTIXAV44A2v/6NZ7ZsXCmE5i0T7Kyoxii7l5gS+Uvf/kKlp56vZjDn5SVZDiL/jF/MfaLDX0y9AYzQlVoYzOWD+PalviAZ+XkcUH618Gu45v6c+0/OaymxunKZnK3UQh7Dbs20rGmNnHzp9J9/4cFXDuVsF1zE0cnyP+x8PAIyKh1Ck4mwDt/xt7N3/E3xzm+N112Lvcf7z1gaRnxe7gqWYTVqR0lL8DKMP+5mERE1SqaBrCZfxTs+ediEskeYK8ndfzF2+ADKktOr3zm/iDOPJGw2zGajxUbN4R8pFBbtne1KTdZIffOuJ0pKCTPUkYks6W09Pj4RjkU55NHobesm84bUwPqZ6WP/8sMvfuhdCS+YBGOMly4Mj/yXDI7nuapveOYbwWiN1Z8f77NiIJSIXe9Wf+GPeigoCP4wyMtYRf7mswD72U0+9HIO8F0lpJJgG/rMdKE7E4lIMx2PiL720lSxNRFNJWPRWFwLPH5uOi+sUMz0xoN06WDTM9/7+vjpXdHFbxyf2jBdONYUd0CanJXkq8P5YwhtO8KUgavm57s+AWMtDR6AMpYCCt7Aok0ZvQRDg74T/CkO/0xzcD9XUsgnwzxC5SBk1PZ4i89veGVfQCZrDk1WeXgOPH+NxUKtvdmO7tZEKm4agIYezdcuWT7A2c0SGZkWM2lUb7zcqL28s2fB5q9+Y1SjRa5P4tjGPMdm7A+2QfirP/62Ot5ByEoF1I8Rn2fFhdmCx11CZvqdWnjE7Px+Hr/sza9nEPdahIrX4gNSpbmp8S9BELo5E644LpK32DCPLgi8L0oyZI+XatdfvYRZMjNcBQS3/vYVu184uHkwmTtzYmh2yx//5XClYQJonm0zTkgWgyOG0Y+CCRWLilx7uCrM7z/ynieEEK5ybdvmkXZ4LZobNIOyH8RBRAaZishtuvDaDt4VocnxWlUmAEK70Kg5yoWpmUbckJM1RwXEyCd+BNrVhsTB3pZ0qxDMzXnCpkNkmvj/3bR+6PS5xtgvN2x6z1jtzR+/Q9/9bzXHDfGzXR00rwFAsqVYZK+BEEE0MeLwPgIe1RPv8M7lclz+AMzUe5G3JwcxyzzL34THN/Nqiwj4ATJZElx72fAcDy8fc7/4tZGsHV+QbTo1Oe2tjfgrg9wiEdmNaiyVec3Vg949vJmhEIY2GVJF4+ab1jbJyVQsQuH2jdd/6XTjvbf96djwuEkkSF9AHYL67d1Wet2wv08wWJJgPwjLsqSU1WpVA0rZbaTe7W138pc85yHIC+BgD4xX9jU6HkUSaApE6++/Ofr29z2PJyPLW5IdCWtiatbxNmIr5S/sK61aOjLjxcKypR0CHBZC8eQ9WNWx0GxsuiwxNXLqytfeYFvJ9sVvXLT5L97zscl/vLdUbER4KEg+OfQDyS91XL3Z/MS4wgSLEUewDslkcnZ2tjPSDoLM2HZtD6nqI+gDxnw15ovYZlxupQPiuV/YL+yvD49WTp3J5fP2yaHqn19/RX9KgTcqFiAcAAtwfgeUq53u/s5X9h4Lhzh9SChPGh7+eU9SgsSKgab7HnhuSe9qQsMRdrptxYqrbjk5U/jMzrPtsUMrBu21K0PZJkvyrMlTh1OOeAOV4ORXIDQy7pihAVZMCBGJRHJT07xPTAgr86GGHofyK5yk3CFofxDC2intiJma+uinTp4rXSvM+MGX7ilVpgF0TzLWnhC8GVtISbopZRQqEEsoKSWDH+lQPCwsM9vSgmwaDi3kaRILxByK/0TEwmjZQwY2XGHwshjQmiuuvf+er17/lltNi45Nnnnyu0/Z5UMSpuPhupCOp6BsKIlglSsuYQKtbHMq9Qd/eDsrhoiRSCSfz1fKlVg8BsIyM39gN/4I3fGAVvoRQCinHbjtfw1X1Aci8eiLe/+pVD7D6QPYnkkY5DBH486XLMssVOodcZO8/l0DJSLRqUK5pzPJFmJ3ecM/v1J6bTlIENQTL0CtCFYUeZEHURhbtr3p+WceXrftxmj7isGOQaFdzk2uQTUv/DjHiOquW3368Ue3bnvTmze3tbdEgoKFmEwmZ/IzrusyOTJSZvOHNIR4OuD5VCMpVw2N2u//yGjJ/SCF+4aGfl4q/pJTj7fI6q5MwpL8C5EELWs1JxISrsuY7/FVLQ0olavtbRGfhvtL4/7mVy6EgjUc6IpMjY2AK7RCpUijkelemi+cFa7D3BAMF00HDBulK+KOiNhCOqbSIoqR1OIVq/vaKh2tEX8N1x9dGUY6nR4fG2fizKz/cqP5VtDMAHgWgPL4GH3kkwWM/x6FuyyrMHnu+flrebWOHefy9netXe2mQjIZCdeRSo5okMVb3m0XNUUiBkOil2UeHgDwhgWDCxQbCLrao2dGjjCr4LLHBXjk8P5Ypg+E5HluUKwY670Sxlu6yFLcRsk3vO7S7Vev8PgvGBcJZ5qJZGJs/Fxbtg1MYSS2oAjZE1+rVotf/86Zf7031bnogyRTpAsnjt/XqOeC6/g1UajUsckmVSzqmXyt7ODuw2eFBCktu1ZZM9imtbt6cbdpIaCyG7DnpdHpqbI0LcVWIxPFqqUtC/padu06WDjr0pZ3aZSk9fTE8eOHD732jTfzborixKmj+zt6VjS3deuASnERB20gbliWWLMkygNagMnJyYtXXBFDoRAijk2Md3f2MLeOXYGdrR+95WOPPd3f1/8uZUhlu4YxNHRkV3CRj7z7RiaeOp4YXNjavTB9dX+2LRPXrsqNTZbz5enpUr1ey+XV2Lk8JK1DL5/IpNP9ndnNGweDKYOHIuiOjEyOPTeUCQl0tZZCaPXcUw9ff9OHa8XZpx77TjKeLddK/f0biD/TMjdqZ64TFrB1bXywk1ewAGjG+wSW8Wv2w1hWLBafyE20ZrM8vbMGP//le267/V8m8xEiW8ra8KldRBft1uePGjncAr/92oVWWEhDg6gSUW8iBdAMJKpl+/kDk7t/OdE0Udm4bkFHW4JrITjc9PmTPKpX7e/+n11v62h6cHKaynkIJ48ffWXlqrX7X3hk4uzpa659L4RDzzz8/Vgmi4LnSjwPBzMVUdvWx7tTJoM/QD4/q5ROJpOv/kBB8DELrFQqtVqts6OD76J1qaz/+sv7Hn78cP+AuO/bt7vu+e3Wc6+0wE8szhYTxttv3rhwoFlyrfEb1mDHjMk2FopzjOkmeB8ZYQwBFCeGp795567rDFyRiP5szJ58x87owLKnH7tH2bp/cG3/4nWEzgvPPDi4ZH2irdPf9gW6uwm3b4jFeGMXCYKp6bxSKpVKQTDivujlSQNRPiJnz51zXRLCTCVDf/anG//kU5uq1cNKXaiVv95R0ei49htC6qf/9MS3v7VnaqoxNzfzR0eCUNpS2kyzGCiZDRO4mtxjw+N//XePf+vzD94YwaWJsALVHcPaxGnlFI68/NKqNa9ftGSNRpdQ5SanWrI9ivtuhaBX9htvuioZi5iCawxOTE5prVPJlD9I+1WPzftt/hMh2Zbs3LZGIDp+4sRtH/3oIw/93N/v6eHhBzoT7WFztFzfmrW6klbRwd2F+pJNS3ZctzoUVmw9aQBzK97zyRjPpZ+mZ+yv3fWUdWZmazYVIp21jJhpaXDH6sZ9HTce0Mbl63a09S/V3GW5x1/ZIzDcv+xyNHQ6Ra9bkViQRSWkBO04amJiIhaLzX/G6j/5/FiwG0IXCgXTNJuamri3BFTKffzxJz772c8++8yzKCCDePfajoEoVjXUFcw2nJKtHK3P2u6EGepfveCKq3p7u1LSMsjfTAIj54pP7To2/vzw9qaIhfLYTNkFY21rNG7wZoSyY/7xWHb1LV/IdCwEU5JhSsd56L6vb7vh1nQG1w+aS3osE73mT6vZ2WKtVk0mk5Zl/Tc+8TevXr1eL5VKzc3N0WjU3wKh1M9++rPP/eUd+1944c8GUm/pijLt4MkJ954NLYZLjclqPRYxjpTr0+Fw26IOI2xWS5XcuUJLqbqxJRqVRq7UcEgvTkdbTV4eQeCYK2q9szq49LadtmkJIwQS6oXckX2P337bu5f1hUOGvxfZtu1cLhfxDn8U999VbP7DL4VCQQjR1NQ0bx6l3Kef3fPgXf+w+djuPq4i/rhLIigNVQ2247ggCrUamCYJwxKYEFopPV5u1EEsTkfbIiZXIl7RJU3kcp2T/5hLrfyj79ihkDBC3Vlraafo77TCoZDHg3hLaH4mX6vX0um0aZqBjBcd/3cAt8dxspeOqn0AAAAASUVORK5CYII=",
-   "stars": 580,
+   "stars": 581,
    "prs": 2,
    "npm": {
     "name": "sfdx-git-delta",
     "version": "6.45.1",
-    "month": 865791,
+    "month": 879607,
     "weekly": [
-     178131,
-     187870,
-     177273,
-     187017,
-     151758,
-     199782,
-     194627,
-     187362,
-     198087,
-     206856,
-     184741,
-     210335
+     180494,
+     189552,
+     176439,
+     190240,
+     189939,
+     201079,
+     195218,
+     181076,
+     205069,
+     205948,
+     186549,
+     211285
     ]
    }
   },
@@ -2059,20 +2063,20 @@
    "npm": {
     "name": "sf-git-merge-driver",
     "version": "2.2.0",
-    "month": 5738,
+    "month": 5701,
     "weekly": [
-     259,
-     924,
-     501,
-     806,
-     688,
-     1354,
-     1477,
-     1185,
-     1326,
-     1201,
-     1002,
-     1785
+     298,
+     912,
+     499,
+     825,
+     902,
+     1399,
+     1413,
+     1334,
+     1148,
+     1183,
+     1038,
+     1734
     ]
    }
   },
@@ -2085,20 +2089,20 @@
    "npm": {
     "name": "sfdx-hardis",
     "version": "8.28.1",
-    "month": 67266,
+    "month": 68211,
     "weekly": [
-     9275,
-     9800,
-     12476,
-     11589,
-     11431,
-     9987,
-     8808,
-     9483,
-     11651,
-     14113,
-     18201,
-     20592
+     8679,
+     9388,
+     13279,
+     12181,
+     12803,
+     10380,
+     8219,
+     9731,
+     12041,
+     15008,
+     18106,
+     20317
     ]
    }
   },
@@ -2111,20 +2115,20 @@
    "npm": {
     "name": "apextestlist",
     "version": "1.17.1",
-    "month": 8296,
+    "month": 8417,
     "weekly": [
-     1715,
-     1834,
-     1880,
-     1877,
-     1435,
-     2000,
-     1871,
-     1770,
-     1711,
-     1998,
-     1906,
-     2193
+     1728,
+     1732,
+     1970,
+     1863,
+     1914,
+     1897,
+     1868,
+     1577,
+     1869,
+     2036,
+     1929,
+     2135
     ]
    }
   }
@@ -2133,46 +2137,46 @@
   {
    "name": "sfmon",
    "version": "4.1.0",
-   "month": 158,
+   "month": 145,
    "weekly": [
     3,
     8,
-    277,
-    52,
-    21,
-    8,
-    286,
-    80,
+    278,
     51,
-    11,
-    35,
-    41
+    21,
+    9,
+    313,
+    55,
+    51,
+    9,
+    44,
+    34
    ]
   },
   {
    "name": "statuspage-prometheus-exporter",
    "version": "2.6.0",
-   "month": 24,
+   "month": 23,
    "weekly": [
     5,
     8,
-    3,
-    3,
-    14,
-    6,
-    19,
-    13,
     5,
+    8,
+    8,
     5,
-    6,
-    6
+    21,
+    11,
+    5,
+    7,
+    5,
+    5
    ]
   }
  ],
  "docker": [
   {
    "name": "mcarvin8/sfmon",
-   "pulls": 4441
+   "pulls": 4481
   },
   {
    "name": "mcarvin8/statuspage-prometheus-exporter",
