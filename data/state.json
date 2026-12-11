@@ -1,15 +1,15 @@
 {
  "fetched": {
-  "github": "2026-12-10T18:34:03.845Z",
+  "github": "2026-12-11T19:51:01.652Z",
   "npm": "2026-12-10T18:34:03.845Z",
-  "crates": "2026-12-10T18:34:03.845Z",
-  "oss": "2026-12-10T18:34:03.845Z",
-  "pypi": "2026-12-10T18:34:03.845Z",
-  "docker": "2026-12-10T18:34:03.845Z"
+  "crates": "2026-12-11T19:51:01.652Z",
+  "oss": "2026-12-11T19:51:01.652Z",
+  "pypi": "2026-12-11T19:51:01.652Z",
+  "docker": "2026-12-11T19:51:01.652Z"
  },
  "github": {
   "followers": 15,
-  "publicRepos": 39,
+  "publicRepos": 41,
   "stars": 82,
   "starsByRepo": {
    "sf-decomposer": 25,
@@ -35,6 +35,8 @@
    "apex-code-coverage-sonarqube": 1,
    "gitlab-rest-api-scripts": 1,
    "apex-tests-git-delta-python": 1,
+   "sf-clean-retrieve-vscode": 0,
+   "sf-clean-retrieve": 0,
    "mcarvin8.github.io": 0,
    "biome-win-arm64-segfault": 0,
    "config-disassembler": 0,
@@ -145,6 +147,14 @@
     "description": "Replaced by https://github.com/mcarvin8/apex-tests-git-delta",
     "language": "Python"
    },
+   "sf-clean-retrieve-vscode": {
+    "description": "Right-click clean retrieve for Salesforce metadata in VS Code, powered by the sf-clean-retrieve CLI plugin.",
+    "language": "TypeScript"
+   },
+   "sf-clean-retrieve": {
+    "description": "Retrieves Salesforce metadata without leaving stale files behind. Removes renamed or deleted files from Experience Bundles, LWC, Aura and static resources, and optionally deletes whole components the org no longer has.",
+    "language": "TypeScript"
+   },
    "mcarvin8.github.io": {
     "description": "",
     "language": "CSS"
@@ -210,7 +220,7 @@
     "language": "Python"
    }
   },
-  "total": 3527,
+  "total": 3550,
   "days": [
    {
     "date": "2025-12-07",
@@ -1687,6 +1697,10 @@
    {
     "date": "2026-12-10",
     "count": 4
+   },
+   {
+    "date": "2026-12-11",
+    "count": 23
    }
   ]
  },
@@ -1936,21 +1950,21 @@
   {
    "name": "config-disassembler",
    "version": "0.12.3",
-   "downloads": 2465,
-   "month": 434,
+   "downloads": 2466,
+   "month": 401,
    "weekly": [
     22,
     4,
     34,
+    38,
+    2,
     4,
-    36,
-    5,
     64,
-    260,
-    376,
-    6,
-    6,
-    11
+    273,
+    364,
+    5,
+    12,
+    5
    ]
   },
   {
@@ -1969,12 +1983,12 @@
     0,
     19,
     0,
-    1,
-    1
+    2,
+    0
    ]
   }
  ],
- "today": "2026-12-10",
+ "today": "2026-12-11",
  "oss": [
   {
    "repo": "forcedotcom/source-deploy-retrieve",
@@ -1985,20 +1999,20 @@
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
     "version": "13.16.3",
-    "month": 2335178,
+    "month": 2341085,
     "weekly": [
-     727310,
-     779854,
-     772550,
-     800542,
-     814669,
-     855890,
-     837325,
-     504792,
-     538416,
-     550824,
-     506965,
-     560267
+     740910,
+     783779,
+     774776,
+     802301,
+     820858,
+     854592,
+     783546,
+     499243,
+     539256,
+     528298,
+     533574,
+     556610
     ]
    }
   },
@@ -2011,20 +2025,20 @@
    "npm": {
     "name": "@salesforce/plugin-deploy-retrieve",
     "version": "4.4.13",
-    "month": 959926,
+    "month": 957883,
     "weekly": [
-     436634,
-     473421,
-     473065,
-     499022,
-     511807,
-     535286,
-     519705,
-     216761,
-     233357,
-     222001,
-     205485,
-     223172
+     445729,
+     477861,
+     473196,
+     502428,
+     515683,
+     533844,
+     465813,
+     215697,
+     231921,
+     212927,
+     214457,
+     220652
     ]
    }
   },
@@ -2037,20 +2051,20 @@
    "npm": {
     "name": "sfdx-git-delta",
     "version": "6.45.1",
-    "month": 879607,
+    "month": 885072,
     "weekly": [
-     180494,
-     189552,
-     176439,
-     190240,
-     189939,
-     201079,
-     195218,
-     181076,
-     205069,
-     205948,
-     186549,
-     211285
+     182365,
+     188870,
+     178604,
+     191266,
+     191105,
+     200161,
+     195797,
+     181042,
+     205459,
+     197562,
+     196850,
+     211470
     ]
    }
   },
@@ -2063,20 +2077,20 @@
    "npm": {
     "name": "sf-git-merge-driver",
     "version": "2.2.0",
-    "month": 5701,
+    "month": 5579,
     "weekly": [
-     298,
-     912,
-     499,
-     825,
-     902,
-     1399,
-     1413,
-     1334,
-     1148,
-     1183,
-     1038,
-     1734
+     331,
+     901,
+     688,
+     640,
+     1245,
+     1251,
+     1456,
+     1287,
+     967,
+     1230,
+     1281,
+     1494
     ]
    }
   },
@@ -2084,25 +2098,25 @@
    "repo": "hardisgroupcom/sfdx-hardis",
    "description": "French-army-knife Toolbox for Salesforce. Orchestrates base commands and assist users with interactive wizards to make much more than native Salesforce CLI + Allows you to define a complete CI/CD Pipeline and Schedule a daily Metadata backup & monitoring of your orgs + AI-enhanced org Documentation",
    "avatar": "data:image/png;base64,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",
-   "stars": 447,
+   "stars": 448,
    "prs": 13,
    "npm": {
     "name": "sfdx-hardis",
     "version": "8.28.1",
-    "month": 68211,
+    "month": 68752,
     "weekly": [
-     8679,
-     9388,
-     13279,
-     12181,
-     12803,
-     10380,
-     8219,
-     9731,
-     12041,
-     15008,
-     18106,
-     20317
+     8441,
+     9735,
+     13060,
+     14220,
+     11106,
+     10021,
+     8286,
+     9904,
+     12848,
+     17688,
+     17010,
+     18177
     ]
    }
   },
@@ -2115,20 +2129,20 @@
    "npm": {
     "name": "apextestlist",
     "version": "1.17.1",
-    "month": 8417,
+    "month": 8456,
     "weekly": [
-     1728,
-     1732,
-     1970,
-     1863,
-     1914,
-     1897,
-     1868,
-     1577,
-     1869,
-     2036,
-     1929,
-     2135
+     1717,
+     1803,
+     1984,
+     1817,
+     2002,
+     1798,
+     1917,
+     1555,
+     1894,
+     2192,
+     1754,
+     2083
     ]
    }
   }
@@ -2137,50 +2151,50 @@
   {
    "name": "sfmon",
    "version": "4.1.0",
-   "month": 145,
+   "month": 144,
    "weekly": [
     3,
-    8,
-    278,
-    51,
-    21,
+    11,
+    281,
+    59,
     9,
-    313,
-    55,
-    51,
-    9,
-    44,
-    34
+    7,
+    316,
+    84,
+    18,
+    10,
+    57,
+    23
    ]
   },
   {
    "name": "statuspage-prometheus-exporter",
    "version": "2.6.0",
-   "month": 23,
+   "month": 22,
    "weekly": [
     5,
     8,
     5,
     8,
-    8,
-    5,
+    9,
+    4,
     21,
     11,
     5,
     7,
-    5,
-    5
+    8,
+    2
    ]
   }
  ],
  "docker": [
   {
    "name": "mcarvin8/sfmon",
-   "pulls": 4481
+   "pulls": 4563
   },
   {
    "name": "mcarvin8/statuspage-prometheus-exporter",
-   "pulls": 5129
+   "pulls": 5183
   }
  ]
 }
