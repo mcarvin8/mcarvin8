@@ -1,4 +1,4 @@
-// Reads every number the cards show from public sources: GitHub GraphQL, npm, crates.io, PyPI and Docker Hub.
+// Reads every number the cards show from public sources: GitHub GraphQL, npm, crates.io, PyPI, Docker Hub and the VS Code Marketplace.
 import { execSync } from 'node:child_process';
 import type { Profile } from './profile.js';
 
@@ -9,6 +9,8 @@ export type NpmPkg = { name: string; version: string; month: number; year: numbe
 export type PypiPkg = { name: string; version: string; month: number; weekly: number[] };
 /** Docker Hub only reports an all-time pull count, so there is no monthly figure or history. */
 export type DockerImage = { name: string; pulls: number };
+/** A VS Code Marketplace extension. `installs` is the Marketplace's all-time install count. */
+export type VscodeExt = { id: string; version: string; installs: number };
 export type Crate = { name: string; version: string; downloads: number; month: number; weekly: number[] };
 
 /** One upstream repo I contribute to. `avatar` is the owner's avatar as a data URI, since README images can't load remote files. */
@@ -23,7 +25,7 @@ export type Oss = {
 };
 
 /** GitHub's description and main language for one of my repos. */
-export type RepoMeta = { description: string; language: string | null };
+export type RepoMeta = { description: string; language: string | null; createdAt: string };
 
 export type Data = {
   today: string;
@@ -33,10 +35,11 @@ export type Data = {
   oss: Oss[];
   pypi: PypiPkg[];
   docker: DockerImage[];
+  vscode: VscodeExt[];
   fetched: Record<Source, string>;
 };
 
-export type Source = 'github' | 'npm' | 'crates' | 'oss' | 'pypi' | 'docker';
+export type Source = 'github' | 'npm' | 'crates' | 'oss' | 'pypi' | 'docker' | 'vscode';
 
 // npm rate-limits bursts (a nightly run makes ~30 calls), so space calls to its hosts out a little.
 const MIN_GAP_MS: Record<string, number> = { 'registry.npmjs.org': 300, 'api.npmjs.org': 1000 };
@@ -116,7 +119,7 @@ export async function fetchGithub(p: Profile): Promise<Data['github']> {
       followers { totalCount }
       contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }
       repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100, orderBy: {field: STARGAZERS, direction: DESC}) {
-        totalCount nodes { name stargazerCount description primaryLanguage { name } }
+        totalCount nodes { name stargazerCount description createdAt primaryLanguage { name } }
       }
     }
   }`;
@@ -124,7 +127,7 @@ export async function fetchGithub(p: Profile): Promise<Data['github']> {
     user: {
       followers: { totalCount: number };
       contributionsCollection: { contributionCalendar: { totalContributions: number; weeks: { contributionDays: { date: string; contributionCount: number }[] }[] } };
-      repositories: { totalCount: number; nodes: { name: string; stargazerCount: number; description: string | null; primaryLanguage: { name: string } | null }[] };
+      repositories: { totalCount: number; nodes: { name: string; stargazerCount: number; description: string | null; createdAt: string; primaryLanguage: { name: string } | null }[] };
     };
   };
   const u = (await gql<Res>(query, { login: p.user })).user;
@@ -136,7 +139,7 @@ export async function fetchGithub(p: Profile): Promise<Data['github']> {
     stars: u.repositories.nodes.reduce((a, n) => a + n.stargazerCount, 0),
     starsByRepo,
     repoMeta: Object.fromEntries(
-      u.repositories.nodes.map((n) => [n.name, { description: n.description?.trim() ?? '', language: n.primaryLanguage?.name ?? null }]),
+      u.repositories.nodes.map((n) => [n.name, { description: n.description?.trim() ?? '', language: n.primaryLanguage?.name ?? null, createdAt: n.createdAt }]),
     ),
     total: cal.totalContributions,
     days: cal.weeks.flatMap((w) => w.contributionDays.map((d) => ({ date: d.date, count: d.contributionCount }))),
@@ -149,13 +152,23 @@ export async function fetchNpm(p: Profile): Promise<NpmPkg[]> {
     `https://registry.npmjs.org/-/v1/search?text=maintainer:${encodeURIComponent(p.npm.maintainer)}&size=250`,
   );
   const exclude = p.npm.exclude.map((s) => new RegExp(s));
-  const wanted = new Set(p.featured.flatMap((f) => f.npm ?? []));
+  const wanted = new Set(listed(p, 'npm'));
   const pkgs = search.objects.map((o) => o.package).filter((pk) => wanted.has(pk.name) || !exclude.some((re) => re.test(pk.name)));
+  // npm's search index lags new packages by a day or more, so look up listed ones it doesn't return yet.
+  for (const name of wanted) {
+    if (pkgs.some((pk) => pk.name === name)) continue;
+    const latest = await getJson<{ version: string }>(`https://registry.npmjs.org/${name}/latest`);
+    pkgs.push({ name, version: latest.version });
+  }
   const range = `${daysAgo(365)}:${daysAgo(1)}`;
   const out: NpmPkg[] = [];
   for (const pk of pkgs) {
     type Range = { downloads: { day: string; downloads: number }[] };
-    const r = await getJson<Range>(`https://api.npmjs.org/downloads/range/${range}/${pk.name}`);
+    // A package published today has no download stats yet: npm answers 404 until the next day.
+    const r = await getJson<Range>(`https://api.npmjs.org/downloads/range/${range}/${pk.name}`).catch((e: Error) => {
+      if (e.message.startsWith('404')) return { downloads: [] };
+      throw e;
+    });
     const byDay = new Map(r.downloads.map((d) => [d.day, d.downloads]));
     const last = (n: number) => r.downloads.slice(-n).reduce((a, d) => a + d.downloads, 0);
     out.push({ name: pk.name, version: pk.version, month: last(30), year: last(365), weekly: weekly(byDay) });
@@ -226,7 +239,7 @@ export async function fetchOss(p: Profile): Promise<Oss[]> {
 }
 
 /** Every registry name of one kind listed anywhere in profile.json. */
-const listed = (p: Profile, key: 'pypi' | 'docker') => [...new Set([...p.featured, ...p.more].flatMap((l) => l[key] ?? []))];
+const listed = (p: Profile, key: 'npm' | 'pypi' | 'docker' | 'vscode') => [...new Set([...p.featured, ...p.more].flatMap((l) => l[key] ?? []))];
 
 /** PyPI version from pypi.org; daily downloads, without mirror traffic, from pypistats.org. */
 export async function fetchPypi(p: Profile): Promise<PypiPkg[]> {
@@ -253,6 +266,25 @@ export async function fetchDocker(p: Profile): Promise<DockerImage[]> {
   return out;
 }
 
+/** Version and all-time installs from the VS Code Marketplace's public gallery API. */
+export async function fetchVscode(p: Profile): Promise<VscodeExt[]> {
+  const ids = listed(p, 'vscode');
+  if (!ids.length) return [];
+  type Gallery = { results: { extensions: { publisher: { publisherName: string }; extensionName: string; versions: { version: string }[]; statistics?: { statisticName: string; value: number }[] }[] }[] };
+  const res = await getJson<Gallery>('https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json;api-version=7.2-preview.1' },
+    // filterType 7 = extension name; flags 914 = include versions, statistics and latest version only.
+    body: JSON.stringify({ filters: [{ criteria: ids.map((value) => ({ filterType: 7, value })) }], flags: 914 }),
+  });
+  return ids.map((id) => {
+    const e = res.results[0]?.extensions.find((x) => `${x.publisher.publisherName}.${x.extensionName}`.toLowerCase() === id.toLowerCase());
+    if (!e) throw new Error(`VS Code Marketplace has no extension ${id}`);
+    const installs = e.statistics?.find((s) => s.statisticName === 'install')?.value ?? 0;
+    return { id, version: e.versions[0]?.version ?? '', installs };
+  });
+}
+
 export const fetchers: Record<Source, (p: Profile) => Promise<unknown>> = {
   github: fetchGithub,
   npm: fetchNpm,
@@ -260,4 +292,5 @@ export const fetchers: Record<Source, (p: Profile) => Promise<unknown>> = {
   oss: fetchOss,
   pypi: fetchPypi,
   docker: fetchDocker,
+  vscode: fetchVscode,
 };

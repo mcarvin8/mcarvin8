@@ -1,11 +1,12 @@
 {
  "fetched": {
-  "github": "2026-12-11T19:51:01.652Z",
-  "npm": "2026-12-10T18:34:03.845Z",
-  "crates": "2026-12-11T19:51:01.652Z",
-  "oss": "2026-12-11T19:51:01.652Z",
-  "pypi": "2026-12-11T19:51:01.652Z",
-  "docker": "2026-12-11T19:51:01.652Z"
+  "github": "2026-12-11T19:57:13.432Z",
+  "npm": "2026-12-11T19:57:13.432Z",
+  "crates": "2026-12-11T19:57:13.432Z",
+  "oss": "2026-12-11T19:57:13.432Z",
+  "pypi": "2026-12-11T19:57:13.432Z",
+  "docker": "2026-12-11T19:57:13.432Z",
+  "vscode": "2026-12-11T19:57:13.432Z"
  },
  "github": {
   "followers": 15,
@@ -57,167 +58,208 @@
   "repoMeta": {
    "sf-decomposer": {
     "description": "Decompose Salesforce metadata into granular, VCS-friendly files; recompose for deployment.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-01-25T22:23:19Z"
    },
    "apex-code-coverage-transformer": {
     "description": "Transform Salesforce Apex code coverage into reports for SonarQube, SonarCloud, GitHub, GitLab, Azure, and Bitbucket.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-02-07T17:26:03Z"
    },
    "xml-disassembler-node": {
     "description": "Disassemble XML into smaller, manageable files and reassemble on demand. Built with Node.js and Rust (Neon).",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-02-02T19:40:26Z"
    },
    "prepare-salesforce-sandboxes": {
     "description": "Create, refresh, and delete Salesforce sandboxes via Simple Salesforce and GitHub/GitLab workflows.",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-10-25T13:25:34Z"
    },
    "sf-git-ai-meta-insights": {
     "description": "Generates AI-written Markdown summaries of Salesforce metadata changes between two Git refs, for PR reviews, deployment audits, and release notes.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-04-11T22:15:13Z"
    },
    "sf-package-combiner": {
     "description": "Merge multiple Salesforce package.xml manifests into 1 deployment manifest.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-11-08T03:26:24Z"
    },
    "sfmon": {
     "description": "Monitor a Salesforce org and expose Prometheus metrics from a long-running Python service.",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2024-09-04T10:27:29Z"
    },
    "apex-tests-git-delta": {
     "description": "Identify Apex test classes for incremental Salesforce deployments by parsing git commit messages.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-04-04T17:53:49Z"
    },
    "sf-gitlab-cicd-template": {
     "description": "GitLab CI/CD template for Salesforce — incremental metadata deployments, sandbox management, static analysis, using the Salesforce CLI, plugins, and shell scripts.",
-    "language": "Shell"
+    "language": "Shell",
+    "createdAt": "2023-06-20T15:37:59Z"
    },
    "sf-flow-coverage": {
     "description": "Get your Salesforce org ready to deploy Flows as active.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-11-20T13:57:07Z"
    },
    "mcarvin8": {
     "description": "",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-11-11T23:22:34Z"
    },
    "3dx": {
     "description": "3dx — third-party developer experience for Salesforce CLI: a modern, community-built sf plugin template — and, optionally, a matching GitHub Action wrapper and MCP server — using npm, Vitest, and Biome.",
-    "language": "JavaScript"
+    "language": "JavaScript",
+    "createdAt": "2026-08-19T18:06:04Z"
    },
    "config-disassembler-node": {
     "description": "Node.js bindings, using napi-rs, for the Rust config-disassembler crate.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-04-29T19:42:41Z"
    },
    "gitlab-llm-kit": {
     "description": "TypeScript toolkit for GitLab REST API access and LLM-powered insights (merge requests, issues, pipelines, security, releases, wiki, and more)",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-04-16T20:11:46Z"
    },
    "xml-disassembler-rust": {
     "description": "Disassemble XML into smaller, manageable files and reassemble on demand.",
-    "language": "Rust"
+    "language": "Rust",
+    "createdAt": "2026-02-04T15:08:16Z"
    },
    "statuspage-prometheus-exporter": {
     "description": "Monitors Atlassian Statuspage.io pages and exports Prometheus metrics for incidents.",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2025-11-03T14:56:50Z"
    },
    "xml2json-disassembler": {
     "description": "Disassemble XML files into smaller, more manageable JSON files and reassemble the XML when needed.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-04-16T19:53:54Z"
    },
    "sfdx-decomposer-python": {
     "description": "Replaced by https://github.com/mcarvin8/sfdx-decomposer-plugin",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2024-01-12T16:01:33Z"
    },
    "sf-decomposer-delta": {
     "description": "Python script to build a Salesforce manifest from a git diff when using the sf-decomposer plugin",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-12-29T20:40:04Z"
    },
    "labels-and-workflows-decomposer": {
     "description": "Replaced by https://github.com/mcarvin8/sfdx-decomposer-plugin",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-11-07T14:44:02Z"
    },
    "apex-code-coverage-sonarqube": {
     "description": "Replaced by https://github.com/mcarvin8/apex-code-coverage-transformer",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-10-05T17:21:18Z"
    },
    "gitlab-rest-api-scripts": {
     "description": "GitLab REST API bash scripts",
-    "language": "Shell"
+    "language": "Shell",
+    "createdAt": "2023-07-18T14:41:57Z"
    },
    "apex-tests-git-delta-python": {
     "description": "Replaced by https://github.com/mcarvin8/apex-tests-git-delta",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-07-06T20:29:54Z"
    },
    "sf-clean-retrieve-vscode": {
     "description": "Right-click clean retrieve for Salesforce metadata in VS Code, powered by the sf-clean-retrieve CLI plugin.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-12-11T15:42:57Z"
    },
    "sf-clean-retrieve": {
     "description": "Retrieves Salesforce metadata without leaving stale files behind. Removes renamed or deleted files from Experience Bundles, LWC, Aura and static resources, and optionally deletes whole components the org no longer has.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-12-11T14:11:02Z"
    },
    "mcarvin8.github.io": {
     "description": "",
-    "language": "CSS"
+    "language": "CSS",
+    "createdAt": "2026-11-28T21:32:17Z"
    },
    "biome-win-arm64-segfault": {
     "description": "Reproduction for biomejs/biome#12909: Biome 2.6.x segfault on win32-arm64",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-11-03T16:41:44Z"
    },
    "config-disassembler": {
     "description": "Disassemble XML files into smaller, version-control friendly pieces and reassemble them on demand.",
-    "language": "Rust"
+    "language": "Rust",
+    "createdAt": "2026-04-27T13:05:22Z"
    },
    "smart-diff": {
     "description": "Generates AI-powered natural-language summaries of git diffs for code review.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2026-04-13T20:51:15Z"
    },
    "testrail-prometheus-exporter": {
     "description": "Prometheus exporter for TestRail test execution metrics.",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2025-11-25T14:29:26Z"
    },
    "sf-cat": {
     "description": "Convert Salesforce Code Analyzer reports to CI/CD-compatible formats",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2025-07-13T01:47:22Z"
    },
    "sf-package-list": {
     "description": "Convert Salesforce package.xml manifests to and from plain-text list format.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2025-03-16T00:13:01Z"
    },
    "xml2json5-disassembler": {
     "description": "Disassemble XML files into smaller, more manageable JSON5 files and reassemble the XML when needed.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2025-03-07T16:37:59Z"
    },
    "sf-profile-query": {
     "description": "Query Salesforce profiles on a schedule using GitLab CI/CD",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2025-01-17T21:43:49Z"
    },
    "sf-git-package-retrievals": {
     "description": "Schedule automated metadata retrievals from a Salesforce org into a Git branch using manifest files (package.xml).",
-    "language": "Shell"
+    "language": "Shell",
+    "createdAt": "2024-11-26T21:26:18Z"
    },
    "xml2yaml-disassembler": {
     "description": "Disassemble XML files into smaller, more manageable YAML files and reassemble the XML when needed.",
-    "language": "TypeScript"
+    "language": "TypeScript",
+    "createdAt": "2024-04-17T14:02:37Z"
    },
    "profiles-decomposer": {
     "description": "Replaced by https://github.com/mcarvin8/sfdx-decomposer-plugin",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2024-01-11T15:13:44Z"
    },
    "permission-sets-decomposer": {
     "description": "Replaced by https://github.com/mcarvin8/sfdx-decomposer-plugin",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-11-14T19:15:51Z"
    },
    "hashing-scripts": {
     "description": "Generate the SHA-256 and BLAKE3 hashes",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-07-31T01:57:26Z"
    },
    "sf-api-version": {
     "description": "Update sourceApiVersion in sfdx-project.json to max API version available in a Salesforce Org",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-07-14T14:05:40Z"
    },
    "sfdx-org-model-python": {
     "description": "Replaced by https://github.com/mcarvin8/sf-org-model-gitlab",
-    "language": "Python"
+    "language": "Python",
+    "createdAt": "2023-06-20T15:38:23Z"
    }
   },
   "total": 3550,
@@ -776,11 +818,11 @@
    },
    {
     "date": "2026-04-24",
-    "count": 29
+    "count": 30
    },
    {
     "date": "2026-04-25",
-    "count": 5
+    "count": 4
    },
    {
     "date": "2026-04-26",
@@ -804,11 +846,11 @@
    },
    {
     "date": "2026-05-01",
-    "count": 32
+    "count": 33
    },
    {
     "date": "2026-05-02",
-    "count": 13
+    "count": 12
    },
    {
     "date": "2026-05-03",
@@ -832,11 +874,11 @@
    },
    {
     "date": "2026-05-08",
-    "count": 5
+    "count": 6
    },
    {
     "date": "2026-05-09",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-05-10",
@@ -916,11 +958,11 @@
    },
    {
     "date": "2026-05-29",
-    "count": 22
+    "count": 23
    },
    {
     "date": "2026-05-30",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-05-31",
@@ -928,11 +970,11 @@
    },
    {
     "date": "2026-06-01",
-    "count": 15
+    "count": 16
    },
    {
     "date": "2026-06-02",
-    "count": 49
+    "count": 48
    },
    {
     "date": "2026-06-03",
@@ -944,11 +986,11 @@
    },
    {
     "date": "2026-06-05",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-06-06",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-06-07",
@@ -1008,11 +1050,11 @@
    },
    {
     "date": "2026-06-21",
-    "count": 1
+    "count": 2
    },
    {
     "date": "2026-06-22",
-    "count": 5
+    "count": 4
    },
    {
     "date": "2026-06-23",
@@ -1120,11 +1162,11 @@
    },
    {
     "date": "2026-07-19",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-07-20",
-    "count": 14
+    "count": 13
    },
    {
     "date": "2026-07-21",
@@ -1228,11 +1270,11 @@
    },
    {
     "date": "2026-08-15",
-    "count": 8
+    "count": 9
    },
    {
     "date": "2026-08-16",
-    "count": 18
+    "count": 17
    },
    {
     "date": "2026-08-17",
@@ -1708,188 +1750,188 @@
   {
    "name": "apex-code-coverage-transformer",
    "version": "5.2.0",
-   "month": 20257,
-   "year": 211211,
+   "month": 20525,
+   "year": 211791,
    "weekly": [
-    4772,
-    5313,
-    5385,
-    5217,
-    4953,
-    5209,
-    4794,
-    4751,
-    4966,
-    4111,
-    4263,
-    5477
+    4941,
+    5296,
+    5375,
+    5257,
+    4882,
+    5239,
+    5109,
+    4249,
+    4947,
+    4090,
+    4389,
+    5614
    ]
   },
   {
    "name": "sf-decomposer",
    "version": "8.2.0",
-   "month": 6716,
-   "year": 28828,
+   "month": 6590,
+   "year": 28922,
    "weekly": [
-    306,
-    376,
+    357,
+    324,
+    343,
     305,
-    340,
-    298,
-    330,
-    782,
-    3257,
-    1506,
-    632,
-    1439,
-    2192
+    301,
+    429,
+    703,
+    3529,
+    1267,
+    861,
+    1732,
+    1700
    ]
   },
   {
    "name": "config-disassembler",
    "version": "5.0.2",
-   "month": 6700,
-   "year": 18987,
+   "month": 6656,
+   "year": 19155,
    "weekly": [
-    86,
-    93,
-    300,
-    103,
+    97,
+    102,
     301,
-    119,
-    831,
-    2179,
-    3077,
-    850,
-    1429,
-    880
+    220,
+    163,
+    110,
+    917,
+    2270,
+    2956,
+    1041,
+    1279,
+    942
    ]
   },
   {
    "name": "sf-package-combiner",
    "version": "4.4.0",
-   "month": 2104,
-   "year": 18023,
+   "month": 1773,
+   "year": 18075,
    "weekly": [
-    422,
-    522,
-    436,
+    416,
+    541,
+    408,
+    322,
+    334,
+    368,
+    234,
+    768,
+    398,
+    493,
     312,
-    333,
-    379,
-    245,
-    775,
-    351,
-    512,
-    293,
-    512
+    467
    ]
   },
   {
    "name": "apex-tests-git-delta",
    "version": "5.4.0",
-   "month": 819,
-   "year": 11685,
+   "month": 837,
+   "year": 11726,
    "weekly": [
-    217,
-    131,
-    332,
-    241,
-    189,
+    186,
+    160,
+    330,
+    228,
+    176,
     211,
-    151,
+    152,
     198,
-    164,
-    195,
-    162,
-    232
+    152,
+    215,
+    240,
+    168
    ]
   },
   {
    "name": "@mcarvin/smart-diff",
    "version": "6.9.0",
-   "month": 2096,
-   "year": 10272,
+   "month": 2103,
+   "year": 10295,
    "weekly": [
-    55,
-    64,
-    91,
-    52,
-    410,
-    150,
-    310,
-    809,
-    959,
-    184,
-    215,
-    229
+    47,
+    67,
+    87,
+    228,
+    251,
+    142,
+    477,
+    1022,
+    585,
+    181,
+    216,
+    236
    ]
   },
   {
    "name": "sf-git-ai-meta-insights",
    "version": "5.8.0",
-   "month": 771,
-   "year": 6595,
+   "month": 778,
+   "year": 6612,
    "weekly": [
-    48,
-    65,
+    30,
+    73,
     57,
-    34,
-    486,
-    91,
-    264,
-    167,
-    403,
-    87,
-    67,
-    169
+    53,
+    471,
+    82,
+    269,
+    215,
+    357,
+    80,
+    97,
+    152
    ]
   },
   {
    "name": "sf-package-list",
    "version": "3.4.0",
-   "month": 759,
-   "year": 5670,
+   "month": 433,
+   "year": 5690,
    "weekly": [
-    185,
-    101,
+    154,
+    98,
+    97,
+    27,
+    77,
+    15,
+    49,
+    579,
+    58,
     69,
-    53,
-    83,
-    16,
-    45,
-    565,
-    75,
-    64,
-    69,
-    170
+    102,
+    152
    ]
   },
   {
    "name": "@mcarvin/gitlab-llm-kit",
    "version": "4.1.0",
-   "month": 689,
-   "year": 5043,
+   "month": 708,
+   "year": 5068,
    "weekly": [
-    61,
-    77,
-    53,
-    68,
-    121,
-    106,
-    105,
-    120,
-    225,
-    162,
-    140,
-    137
+    57,
+    73,
+    48,
+    72,
+    134,
+    104,
+    94,
+    157,
+    203,
+    161,
+    173,
+    109
    ]
   },
   {
    "name": "sf-flow-coverage",
    "version": "0.13.0",
-   "month": 3786,
-   "year": 3786,
+   "month": 3806,
+   "year": 3806,
    "weekly": [
     0,
     0,
@@ -1900,49 +1942,69 @@
     0,
     0,
     0,
-    2637,
-    977,
-    172
+    2721,
+    927,
+    158
    ]
   },
   {
    "name": "@mcarvin/3dx",
    "version": "1.5.1",
-   "month": 225,
-   "year": 2972,
+   "month": 208,
+   "year": 2979,
    "weekly": [
-    50,
-    78,
-    55,
-    11,
-    20,
-    20,
-    24,
-    47,
-    49,
-    33,
-    40,
-    75
+    64,
+    64,
+    44,
+    13,
+    21,
+    23,
+    19,
+    65,
+    30,
+    37,
+    70,
+    48
    ]
   },
   {
    "name": "sf-cat",
    "version": "2.1.2",
-   "month": 162,
-   "year": 2960,
+   "month": 170,
+   "year": 2971,
    "weekly": [
-    50,
-    46,
-    30,
-    14,
-    22,
-    20,
+    43,
+    42,
+    31,
+    13,
     27,
-    18,
     19,
-    27,
-    18,
-    91
+    25,
+    19,
+    17,
+    33,
+    65,
+    50
+   ]
+  },
+  {
+   "name": "sf-clean-retrieve",
+   "version": "0.1.0",
+   "month": 0,
+   "year": 0,
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ]
   }
  ],
@@ -2195,6 +2257,13 @@
   {
    "name": "mcarvin8/statuspage-prometheus-exporter",
    "pulls": 5183
+  }
+ ],
+ "vscode": [
+  {
+   "id": "mcarvin8.sf-clean-retrieve-vscode",
+   "version": "0.2.0",
+   "installs": 1
   }
  ]
 }

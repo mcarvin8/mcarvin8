@@ -89,7 +89,7 @@
     { "repo": "sf-cat", "npm": ["sf-cat"] },
     { "repo": "sfmon", "pypi": ["sfmon"], "docker": ["mcarvin8/sfmon"] },
     { "repo": "statuspage-prometheus-exporter", "pypi": ["statuspage-prometheus-exporter"], "docker": ["mcarvin8/statuspage-prometheus-exporter"] },
-    { "repo": "sf-gitlab-cicd-template" }
+    { "repo": "sf-clean-retrieve", "npm": ["sf-clean-retrieve"], "vscode": ["mcarvin8.sf-clean-retrieve-vscode"] }
   ],
   "contributions": [
     { "repo": "forcedotcom/source-deploy-retrieve", "npm": "@salesforce/source-deploy-retrieve" },

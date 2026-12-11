@@ -43,7 +43,7 @@ export function summarize(d: Data): Summary {
     npmYear: d.npm.reduce((a, p) => a + p.year, 0),
     npmMonth: d.npm.reduce((a, p) => a + p.month, 0),
     cratesAll: d.crates.reduce((a, c) => a + c.downloads, 0),
-    packages: d.npm.length + d.crates.length + d.pypi.length + d.docker.length,
+    packages: d.npm.length + d.crates.length + d.pypi.length + d.docker.length + (d.vscode ?? []).length,
     contributions: d.github.total,
     streak: s.current,
     bestStreak: s.best,
@@ -53,7 +53,7 @@ export function summarize(d: Data): Summary {
 }
 
 /** `month` and `weekly` sum npm, crates.io and PyPI downloads; `pulls` is the all-time Docker Hub count. */
-export type ProjectStats = { version?: string; month: number; pulls: number; stars: number; weekly: number[]; registry: string };
+export type ProjectStats = { version?: string; month: number; pulls: number; installs: number; stars: number; weekly: number[]; registry: string };
 
 export function projectStats(f: Listing, d: Data): ProjectStats {
   const npm = d.npm.filter((p) => f.npm?.includes(p.name));
@@ -66,6 +66,7 @@ export function projectStats(f: Listing, d: Data): ProjectStats {
     version: crates[0]?.version ?? npm[0]?.version ?? pypi[0]?.version,
     month: pkgs.reduce((a, p) => a + p.month, 0),
     pulls: docker.reduce((a, x) => a + x.pulls, 0),
+    installs: (d.vscode ?? []).filter((x) => f.vscode?.includes(x.id)).reduce((a, x) => a + x.installs, 0),
     stars: d.github.starsByRepo[f.repo] ?? 0,
     weekly,
     registry: [crates.length ? 'crates.io' : '', npm.length ? 'npm' : ''].filter(Boolean).join(' + '),
@@ -159,7 +160,7 @@ export function statsTiles(s: Summary): { value: string; label: string }[] {
   return [
     { value: compact(s.npmYear), label: 'npm downloads · last 12 months' },
     { value: compact(s.cratesAll), label: 'crates.io downloads · all time' },
-    { value: String(s.packages), label: 'packages · npm, crates, PyPI, Docker' },
+    { value: String(s.packages), label: 'packages & extensions published' },
     { value: commas(s.contributions), label: 'contributions · last 12 months' },
     { value: `${s.streak} ${s.streak === 1 ? 'day' : 'days'}`, label: `current streak · best ${s.bestStreak}` },
     { value: String(s.stars), label: `stars across ${s.publicRepos} public repos` },
@@ -289,11 +290,22 @@ export const TW = 272;
 
 const LANG_TONE: Record<string, string> = { TypeScript: 'ts', JavaScript: 'node', Rust: 'rust', Python: 'py', Shell: 'bash' };
 
-export type TileInfo = { name: string; description: string; language: string | null; ps: ProjectStats };
+/** `isNew`: the repo is under NEW_DAYS old. `vscode`: it also ships a VS Code extension. */
+export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; vscode: boolean; ps: ProjectStats };
+
+const NEW_DAYS = 30;
 
 export function tileInfo(m: Profile['more'][number], d: Data): TileInfo {
   const meta = d.github.repoMeta[m.repo];
-  return { name: m.repo, description: meta?.description ?? '', language: meta?.language ?? null, ps: projectStats(m, d) };
+  const age = meta?.createdAt ? (Date.parse(`${d.today}T23:59:59Z`) - Date.parse(meta.createdAt)) / 864e5 : Infinity;
+  return {
+    name: m.repo,
+    description: meta?.description ?? '',
+    language: meta?.language ?? null,
+    isNew: age < NEW_DAYS,
+    vscode: !!m.vscode?.length,
+    ps: projectStats(m, d),
+  };
 }
 
 export function tile(name: ThemeName, info: TileInfo): string {
@@ -303,12 +315,18 @@ export function tile(name: ThemeName, info: TileInfo): string {
   const { ps } = info;
   let body = frame(t, TW, H);
 
-  // The name gets the full width; the language sits under it as a GitHub-style dot.
-  const nameSize = Math.min(15, (TW - pad * 2) / ([...info.name].length * 0.6));
+  // A "new" chip marks repos under NEW_DAYS old and drops off by itself after that.
+  let chipW = 0;
+  if (info.isNew) {
+    chipW = textWidth('new', 10.5, { mono: true }) + 20;
+    body += chip(t, TW - pad - chipW, 16, 'new', 'node', 10.5).svg;
+  }
+  // The name gets the rest of the width; the language sits under it as a GitHub-style dot.
+  const nameSize = Math.min(15, (TW - pad * 2 - (chipW ? chipW + 8 : 0)) / ([...info.name].length * 0.6));
   body += text(pad, 32, info.name, { size: Math.round(nameSize * 10) / 10, fill: t.fg, weight: 700 });
   if (info.language) {
     const tone = t.tones[LANG_TONE[info.language] ?? 'muted'] ?? t.muted;
-    body += `<circle cx="${pad + 4}" cy="47" r="4" fill="${tone}"/>` + text(pad + 13, 51, info.language, { size: 11, fill: t.muted, mono: true });
+    body += `<circle cx="${pad + 4}" cy="47" r="4" fill="${tone}"/>` + text(pad + 13, 51, info.vscode ? `${info.language} · CLI + VS Code` : info.language, { size: 11, fill: t.muted, mono: true });
   }
 
   wrap(info.description, TW - pad * 2, 12.5, 3).forEach((l, i) => {
@@ -328,7 +346,12 @@ export function tile(name: ThemeName, info: TileInfo): string {
 
 /** The facts line under a card, e.g. "v4.1.0  ·  429/mo  ·  4.3k pulls  ·  ★ 2". Stars go first when it doesn't fit. */
 export function shortFacts(ps: ProjectStats, maxWidth: number, size: number, sep = '  ·  '): string {
-  const base = [ps.version && `v${ps.version}`, ps.month && `${compact(ps.month)}/mo`, ps.pulls && `${compact(ps.pulls)} pulls`].filter(Boolean) as string[];
+  const base = [
+    ps.version && `v${ps.version}`,
+    ps.month && `${compact(ps.month)}/mo`,
+    ps.pulls && `${compact(ps.pulls)} pulls`,
+    ps.installs && `${compact(ps.installs)} ${ps.installs === 1 ? 'install' : 'installs'}`,
+  ].filter(Boolean) as string[];
   const withStars = ps.stars ? [...base, `★ ${ps.stars}`] : base;
   const line = (xs: string[]) => xs.join(sep);
   return textWidth(line(withStars), size, { mono: true }) <= maxWidth ? line(withStars) : line(base);
@@ -340,13 +363,15 @@ export function longFacts(ps: ProjectStats): string[] {
     ps.version && `v${ps.version}`,
     ps.month && `${commas(ps.month)} downloads in the last 30 days`,
     ps.pulls && `${commas(ps.pulls)} Docker pulls`,
+    ps.installs && `${commas(ps.installs)} VS Code ${ps.installs === 1 ? 'install' : 'installs'}`,
     ps.stars && `${ps.stars} stars`,
   ].filter(Boolean) as string[];
 }
 
 export function tileAlt(info: TileInfo): string {
   const { ps } = info;
-  return `${info.name}: ${info.description} ${[info.language, ...longFacts(ps)].filter(Boolean).join(', ')}.`;
+  const kind = [info.isNew && 'new', info.vscode && 'CLI plugin with a VS Code extension'].filter(Boolean);
+  return `${info.name}: ${info.description} ${[info.language, ...kind, ...longFacts(ps)].filter(Boolean).join(', ')}.`;
 }
 
 // ---------- toolbox ----------
