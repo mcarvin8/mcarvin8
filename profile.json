@@ -55,11 +55,12 @@
       "chips": [["Salesforce CLI", "sf"], ["TypeScript", "ts"]]
     },
     {
-      "id": "smart-diff",
-      "repo": "smart-diff",
-      "npm": ["@mcarvin/smart-diff"],
-      "line": "AI-written, plain-English summaries of git diffs for PR descriptions, code review and release notes.",
-      "chips": [["AI", "ai"], ["TypeScript", "ts"]]
+      "id": "config-disassembler",
+      "repo": "config-disassembler",
+      "crates": ["config-disassembler"],
+      "npm": ["config-disassembler"],
+      "line": "Splits deeply nested XML, like Salesforce metadata, into diff-friendly files and back. Rust core with npm bindings; powers sf-decomposer.",
+      "chips": [["Rust", "rust"], ["napi-rs", "node"]]
     },
     {
       "id": "sf-flow-coverage",
@@ -81,14 +82,10 @@
     ["Prometheus", "prom"]
   ],
   "more": [
-    { "repo": "config-disassembler", "crates": ["config-disassembler"], "npm": ["config-disassembler"] },
+    { "repo": "smart-diff", "npm": ["@mcarvin/smart-diff"] },
     { "repo": "sf-package-combiner", "npm": ["sf-package-combiner"] },
     { "repo": "apex-tests-git-delta", "npm": ["apex-tests-git-delta"] },
-    { "repo": "sf-git-ai-meta-insights", "npm": ["sf-git-ai-meta-insights"] },
-    { "repo": "sf-package-list", "npm": ["sf-package-list"] },
-    { "repo": "sf-cat", "npm": ["sf-cat"] },
     { "repo": "sfmon", "pypi": ["sfmon"], "docker": ["mcarvin8/sfmon"] },
-    { "repo": "statuspage-prometheus-exporter", "pypi": ["statuspage-prometheus-exporter"], "docker": ["mcarvin8/statuspage-prometheus-exporter"] },
     { "repo": "sf-clean-retrieve", "npm": ["sf-clean-retrieve"], "vscode": ["mcarvin8.sf-clean-retrieve-vscode"] }
   ],
   "contributions": [
