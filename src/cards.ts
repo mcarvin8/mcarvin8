@@ -53,7 +53,8 @@ export function summarize(d: Data): Summary {
 }
 
 /** `month` and `weekly` sum npm, crates.io and PyPI downloads; `pulls` is the all-time Docker Hub count. */
-export type ProjectStats = { version?: string; month: number; pulls: number; installs: number; stars: number; weekly: number[]; registry: string };
+/** `extensions`: how many VS Code extensions the listing ships (installs can still be 0). */
+export type ProjectStats = { version?: string; month: number; pulls: number; installs: number; extensions: number; stars: number; weekly: number[]; registry: string };
 
 export function projectStats(f: Listing, d: Data): ProjectStats {
   const npm = d.npm.filter((p) => f.npm?.includes(p.name));
@@ -67,9 +68,10 @@ export function projectStats(f: Listing, d: Data): ProjectStats {
     month: pkgs.reduce((a, p) => a + p.month, 0),
     pulls: docker.reduce((a, x) => a + x.pulls, 0),
     installs: (d.vscode ?? []).filter((x) => f.vscode?.includes(x.id)).reduce((a, x) => a + x.installs, 0),
+    extensions: f.vscode?.length ?? 0,
     stars: d.github.starsByRepo[f.repo] ?? 0,
     weekly,
-    registry: [crates.length ? 'crates.io' : '', npm.length ? 'npm' : ''].filter(Boolean).join(' + '),
+    registry: [crates.length ? 'crates.io' : '', npm.length ? 'npm' : '', f.vscode?.length ? 'VS Code' : ''].filter(Boolean).join(' + '),
   };
 }
 
@@ -220,7 +222,7 @@ export function project(name: ThemeName, f: Featured, ps: ProjectStats): string 
   let regW = 0;
   if (ps.registry) {
     regW = textWidth(ps.registry, 11, { mono: true }) + 20;
-    body += chip(t, PW - pad - regW, 20, ps.registry, ps.registry.startsWith('crates') ? 'rust' : 'npm', 11).svg;
+    body += chip(t, PW - pad - regW, 20, ps.registry, ps.registry.startsWith('crates') ? 'rust' : ps.registry.includes('VS Code') ? 'gha' : 'npm', 11).svg;
   }
   const nameAvail = PW - pad * 2 - regW - 10;
   const nameSize = Math.min(19, nameAvail / ([...f.id].length * 0.6));
@@ -363,14 +365,15 @@ export function longFacts(ps: ProjectStats): string[] {
     ps.version && `v${ps.version}`,
     ps.month && `${commas(ps.month)} downloads in the last 30 days`,
     ps.pulls && `${commas(ps.pulls)} Docker pulls`,
+    ps.extensions && 'with a VS Code extension',
     ps.installs && `${commas(ps.installs)} VS Code ${ps.installs === 1 ? 'install' : 'installs'}`,
-    ps.stars && `${ps.stars} stars`,
+    ps.stars && `${ps.stars} ${ps.stars === 1 ? 'star' : 'stars'}`,
   ].filter(Boolean) as string[];
 }
 
 export function tileAlt(info: TileInfo): string {
   const { ps } = info;
-  const kind = [info.isNew && 'new', info.vscode && 'CLI plugin with a VS Code extension'].filter(Boolean);
+  const kind = [info.isNew && 'new'].filter(Boolean);
   return `${info.name}: ${info.description} ${[info.language, ...kind, ...longFacts(ps)].filter(Boolean).join(', ')}.`;
 }
 
