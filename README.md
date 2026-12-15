@@ -43,6 +43,6 @@
 <a href="https://github.com/wisefoxme/apex-test-list"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-wisefoxme-apex-test-list-dark.svg"><img src="assets/oss-wisefoxme-apex-test-list-light.svg" width="49%" alt="wisefoxme/apex-test-list: Generate a list of Apex tests to run based on changes in your project&#39;s metadata for your CI/CD pipelines in Salesforce DX-based projects 39 PRs merged by me, 17 stars, v1.17.2, 8,909 npm downloads in the last 30 days."></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="335k npm downloads · last 12 months, 3.2k crates.io downloads · all time, 20 packages &amp; extensions published, 3,688 contributions · last 12 months, 11 days current streak · best 19, 82 stars across 43 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="335k npm downloads · last 12 months, 3.2k crates.io downloads · all time, 20 packages &amp; extensions published, 3,689 contributions · last 12 months, 11 days current streak · best 19, 82 stars across 43 public repos"></picture>
 
 <p align="center"><sub>Cards drawn by <a href="https://github.com/mcarvin8/mcarvin8/tree/main/src">src/</a> in this repo · numbers redrawn every night by a GitHub Action</sub></p>
