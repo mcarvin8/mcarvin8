@@ -87,7 +87,8 @@
     { "repo": "sf-package-combiner", "npm": ["sf-package-combiner"] },
     { "repo": "apex-tests-git-delta", "npm": ["apex-tests-git-delta"] },
     { "repo": "sfmon", "pypi": ["sfmon"], "docker": ["mcarvin8/sfmon"] },
-    { "repo": "sf-clean-retrieve", "npm": ["sf-clean-retrieve"], "vscode": ["mcarvin8.sf-clean-retrieve-vscode"] }
+    { "repo": "sf-clean-retrieve", "npm": ["sf-clean-retrieve"], "vscode": ["mcarvin8.sf-clean-retrieve-vscode"] },
+    { "repo": "aplint", "crates": ["aplint"] }
   ],
   "contributions": [
     { "repo": "forcedotcom/source-deploy-retrieve", "npm": "@salesforce/source-deploy-retrieve" },
