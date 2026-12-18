@@ -44,6 +44,7 @@
       "id": "sf-decomposer",
       "repo": "sf-decomposer",
       "npm": ["sf-decomposer"],
+      "links": [{ "label": "Benchmarks", "url": "https://mcarvin8.github.io/sf-decomposer/" }],
       "line": "Splits big Salesforce metadata files into small, diff-friendly files and rebuilds them to deploy. Powered by the config-disassembler Rust crate.",
       "chips": [["Salesforce CLI", "sf"], ["TypeScript", "ts"]]
     },
@@ -88,7 +89,12 @@
     { "repo": "apex-tests-git-delta", "npm": ["apex-tests-git-delta"] },
     { "repo": "sfmon", "pypi": ["sfmon"], "docker": ["mcarvin8/sfmon"] },
     { "repo": "sf-clean-retrieve", "npm": ["sf-clean-retrieve"], "vscode": ["mcarvin8.sf-clean-retrieve-vscode"] },
-    { "repo": "aplint", "crates": ["aplint"], "npm": ["@mcarvin/aplint"] }
+    {
+      "repo": "aplint",
+      "crates": ["aplint"],
+      "npm": ["@mcarvin/aplint"],
+      "links": [{ "label": "Docs", "url": "https://mcarvin8.github.io/aplint/" }]
+    }
   ],
   "contributions": [
     { "repo": "forcedotcom/source-deploy-retrieve", "npm": "@salesforce/source-deploy-retrieve" },

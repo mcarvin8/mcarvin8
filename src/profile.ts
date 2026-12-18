@@ -2,8 +2,11 @@ import { readFileSync } from 'node:fs';
 
 export type Tag = [label: string, tone: string];
 
+/** A page that belongs to a project, like its docs or benchmarks. The site shows it as a link on the project's card. */
+export type PageLink = { label: string; url: string };
+
 /** A repo of mine and the registries it publishes to. `docker` names are Docker Hub repos (owner/name); `vscode` names are Marketplace IDs (publisher.extension). */
-export type Listing = { repo: string; npm?: string[]; crates?: string[]; pypi?: string[]; docker?: string[]; vscode?: string[] };
+export type Listing = { repo: string; npm?: string[]; crates?: string[]; pypi?: string[]; docker?: string[]; vscode?: string[]; links?: PageLink[] };
 
 export type Featured = Listing & { id: string; line: string; chips: Tag[] };
 
