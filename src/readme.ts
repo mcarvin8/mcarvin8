@@ -1,7 +1,7 @@
 // Writes README.md: the drawn cards as <picture> tags that follow the viewer's light or dark theme,
 // with plain Markdown for the parts that need clickable links.
 import type { Data } from './fetch.js';
-import type { Listing, Profile } from './profile.js';
+import type { Profile } from './profile.js';
 import { longFacts, ossAlt, prLabel, projectStats, statsTiles, summarize, tileAlt, tileInfo } from './cards.js';
 import { esc } from './svg.js';
 
@@ -10,15 +10,6 @@ const pic = (file: string, alt: string, attrs = 'width="100%"') =>
 
 const link = (url: string, inner: string, title?: string) =>
   `<a href="${esc(url)}"${title ? ` title="${esc(title)}"` : ''}>${inner}</a>`;
-
-// The cards are images, so each is one link to its repo. A project's other pages (docs, benchmarks) go in a
-// line of plain links under its group of cards instead.
-const pageLinks = (entries: Listing[]): string[] => {
-  const items = entries
-    .filter((e) => (e.links ?? []).length > 0)
-    .map((e) => [esc(e.repo), ...(e.links ?? []).map((l) => link(l.url, `${esc(l.label)} ↗`))].join(' · '));
-  return items.length > 0 ? [`<p align="center"><sub>${items.join(' &nbsp;|&nbsp; ')}</sub></p>`] : [];
-};
 
 export function readme(p: Profile, d: Data): string {
   const s = summarize(d);
@@ -39,19 +30,18 @@ export function readme(p: Profile, d: Data): string {
     `<p align="center">\n${p.featured
       .map((f) => {
         const ps = projectStats(f, d);
-        return link(`${gh}/${f.repo}`, pic(`project-${f.id}`, `${f.id}: ${f.line} ${longFacts(ps).join(', ')}.`, 'width="49%"'));
+        // A card links to the project's docs site when it has one, otherwise to its repo.
+        return link(f.docs ?? `${gh}/${f.repo}`, pic(`project-${f.id}`, `${f.id}: ${f.line} ${longFacts(ps).join(', ')}.`, 'width="49%"'));
       })
       .join('\n')}\n</p>`,
   );
-  out.push(...pageLinks(p.featured));
 
   out.push(pic('label-more', 'More projects'));
   out.push(
     `<p align="center">\n${p.more
-      .map((m) => link(`${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
+      .map((m) => link(m.docs ?? `${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
       .join('\n')}\n</p>`,
   );
-  out.push(...pageLinks(p.more));
 
   out.push(pic('toolbox', `Toolbox: ${p.toolbox.map(([l]) => l).join(', ')}`));
 

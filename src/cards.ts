@@ -213,6 +213,8 @@ export function label(name: ThemeName, title: string, sub: string, tone = 'sf'):
 
 export const PW = 414;
 
+const DOCS = 'docs ↗';
+
 export function project(name: ThemeName, f: Featured, ps: ProjectStats): string {
   const t = theme(name);
   const H = 214;
@@ -232,7 +234,13 @@ export function project(name: ThemeName, f: Featured, ps: ProjectStats): string 
     body += text(pad, 68 + i * 20, l, { size: 13.5, fill: t.muted });
   });
 
-  body += chipRow(t, pad, 132, PW - pad, f.chips, 11).svg;
+  // A project with a docs site gets a "docs ↗" chip at the end of the chip row, since the card links there.
+  let docsW = 0;
+  if (f.docs) {
+    docsW = textWidth(DOCS, 11, { mono: true }) + 20;
+    body += chip(t, PW - pad - docsW, 132, DOCS, 'gha', 11).svg;
+  }
+  body += chipRow(t, pad, 132, PW - pad - (docsW ? docsW + 8 : 0), f.chips, 11).svg;
   body += `<line x1="${pad}" x2="${PW - pad}" y1="168.5" y2="168.5" stroke="${t.border}" stroke-opacity="0.7"/>`;
 
   const facts = shortFacts(ps, PW - pad * 2 - 116, 12.5);
@@ -294,7 +302,7 @@ const LANG_TONE: Record<string, string> = { TypeScript: 'ts', JavaScript: 'node'
 
 /** `isNew`: the repo is under NEW_DAYS old. `vscode`: it also ships a VS Code extension. */
 /** `ships`: extra ways it's published, shown next to the language ("CLI + VS Code", "crate + npm"). */
-export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; ships: string; ps: ProjectStats };
+export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; ships: string; docs: boolean; ps: ProjectStats };
 
 const NEW_DAYS = 30;
 
@@ -307,6 +315,7 @@ export function tileInfo(m: Profile['more'][number], d: Data): TileInfo {
     language: meta?.language ?? null,
     isNew: age < NEW_DAYS,
     ships: m.vscode?.length ? 'CLI + VS Code' : m.crates?.length && m.npm?.length ? 'crate + npm' : '',
+    docs: Boolean(m.docs),
     ps: projectStats(m, d),
   };
 }
@@ -319,10 +328,16 @@ export function tile(name: ThemeName, info: TileInfo): string {
   let body = frame(t, TW, H);
 
   // A "new" chip marks repos under NEW_DAYS old and drops off by itself after that.
+  // A "docs ↗" chip marks a tile that links to the project's docs site.
   let chipW = 0;
   if (info.isNew) {
     chipW = textWidth('new', 10.5, { mono: true }) + 20;
     body += chip(t, TW - pad - chipW, 16, 'new', 'node', 10.5).svg;
+  }
+  if (info.docs) {
+    const w = textWidth(DOCS, 10.5, { mono: true }) + 20;
+    body += chip(t, TW - pad - chipW - (chipW ? 6 : 0) - w, 16, DOCS, 'gha', 10.5).svg;
+    chipW += w + (chipW ? 6 : 0);
   }
   // The name gets the rest of the width; the language sits under it as a GitHub-style dot.
   const nameSize = Math.min(15, (TW - pad * 2 - (chipW ? chipW + 8 : 0)) / ([...info.name].length * 0.6));

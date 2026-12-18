@@ -44,10 +44,7 @@
       "id": "sf-decomposer",
       "repo": "sf-decomposer",
       "npm": ["sf-decomposer"],
-      "links": [
-        { "label": "Docs", "url": "https://mcarvin8.github.io/sf-decomposer/" },
-        { "label": "Benchmarks", "url": "https://mcarvin8.github.io/sf-decomposer/benchmarks/" }
-      ],
+      "docs": "https://mcarvin8.github.io/sf-decomposer/",
       "line": "Splits big Salesforce metadata files into small, diff-friendly files and rebuilds them to deploy. Powered by the config-disassembler Rust crate.",
       "chips": [["Salesforce CLI", "sf"], ["TypeScript", "ts"]]
     },
@@ -55,6 +52,7 @@
       "id": "apex-code-coverage-transformer",
       "repo": "apex-code-coverage-transformer",
       "npm": ["apex-code-coverage-transformer"],
+      "docs": "https://mcarvin8.github.io/apex-code-coverage-transformer/",
       "line": "Turns Salesforce Apex code coverage JSON into reports for SonarQube, GitHub, GitLab, Azure DevOps and Bitbucket.",
       "chips": [["Salesforce CLI", "sf"], ["TypeScript", "ts"]]
     },
@@ -71,7 +69,7 @@
       "repo": "sf-flow-coverage",
       "npm": ["sf-flow-coverage"],
       "vscode": ["mcarvin8.sf-flow-coverage-vscode"],
-      "links": [{ "label": "Docs", "url": "https://mcarvin8.github.io/sf-flow-coverage/" }],
+      "docs": "https://mcarvin8.github.io/sf-flow-coverage/",
       "line": "Gets Salesforce orgs ready to deploy Flows as active. The VS Code extension shows which Flows each Apex test covers, right above the test.",
       "chips": [["Salesforce CLI", "sf"], ["Flows", "sf"], ["TypeScript", "ts"]]
     }
@@ -97,7 +95,7 @@
       "repo": "aplint",
       "crates": ["aplint"],
       "npm": ["@mcarvin/aplint"],
-      "links": [{ "label": "Docs", "url": "https://mcarvin8.github.io/aplint/" }]
+      "docs": "https://mcarvin8.github.io/aplint/"
     }
   ],
   "contributions": [
