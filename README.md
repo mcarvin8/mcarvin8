@@ -19,6 +19,8 @@
 <a href="https://github.com/mcarvin8/sf-flow-coverage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sf-flow-coverage-dark.svg"><img src="assets/project-sf-flow-coverage-light.svg" width="49%" alt="sf-flow-coverage: Gets Salesforce orgs ready to deploy Flows as active. The VS Code extension shows which Flows each Apex test covers, right above the test. v0.18.0, 5,227 downloads in the last 30 days, with a VS Code extension, 1 VS Code install, 1 star."></picture></a>
 </p>
 
+<p align="center"><sub>sf-decomposer · <a href="https://mcarvin8.github.io/sf-decomposer/">Benchmarks ↗</a></sub></p>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-more-dark.svg"><img src="assets/label-more-light.svg" width="100%" alt="More projects"></picture>
 
 <p align="center">
@@ -29,6 +31,8 @@
 <a href="https://github.com/mcarvin8/sf-clean-retrieve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sf-clean-retrieve-dark.svg"><img src="assets/tile-sf-clean-retrieve-light.svg" width="32%" alt="sf-clean-retrieve: Retrieves Salesforce metadata without leaving stale files behind. Removes renamed or deleted files from Experience Bundles, LWC, Aura and static resources, and optionally deletes whole components the org no longer has. TypeScript, new, v0.1.0, 560 downloads in the last 30 days, with a VS Code extension, 1 VS Code install."></picture></a>
 <a href="https://github.com/mcarvin8/aplint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-aplint-dark.svg"><img src="assets/tile-aplint-light.svg" width="32%" alt="aplint: An extremely fast Salesforce Apex and Flow linter, written in Rust. Rust, new, v0.7.1, 682 downloads in the last 30 days."></picture></a>
 </p>
+
+<p align="center"><sub>aplint · <a href="https://mcarvin8.github.io/aplint/">Docs ↗</a></sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" width="100%" alt="Toolbox: TypeScript, Node.js, Rust, Python, Bash, Salesforce, GitLab CI, GitHub Actions, Prometheus"></picture>
 

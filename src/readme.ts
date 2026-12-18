@@ -1,7 +1,7 @@
 // Writes README.md: the drawn cards as <picture> tags that follow the viewer's light or dark theme,
 // with plain Markdown for the parts that need clickable links.
 import type { Data } from './fetch.js';
-import type { Profile } from './profile.js';
+import type { Listing, Profile } from './profile.js';
 import { longFacts, ossAlt, prLabel, projectStats, statsTiles, summarize, tileAlt, tileInfo } from './cards.js';
 import { esc } from './svg.js';
 
@@ -10,6 +10,13 @@ const pic = (file: string, alt: string, attrs = 'width="100%"') =>
 
 const link = (url: string, inner: string, title?: string) =>
   `<a href="${esc(url)}"${title ? ` title="${esc(title)}"` : ''}>${inner}</a>`;
+
+// The cards are images, so each is one link to its repo. A project's other pages (docs, benchmarks) go in a
+// line of plain links under its group of cards instead.
+const pageLinks = (entries: Listing[]): string[] => {
+  const items = entries.flatMap((e) => (e.links ?? []).map((l) => `${esc(e.repo)} · ${link(l.url, `${esc(l.label)} ↗`)}`));
+  return items.length > 0 ? [`<p align="center"><sub>${items.join(' &nbsp;|&nbsp; ')}</sub></p>`] : [];
+};
 
 export function readme(p: Profile, d: Data): string {
   const s = summarize(d);
@@ -34,6 +41,7 @@ export function readme(p: Profile, d: Data): string {
       })
       .join('\n')}\n</p>`,
   );
+  out.push(...pageLinks(p.featured));
 
   out.push(pic('label-more', 'More projects'));
   out.push(
@@ -41,6 +49,7 @@ export function readme(p: Profile, d: Data): string {
       .map((m) => link(`${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
       .join('\n')}\n</p>`,
   );
+  out.push(...pageLinks(p.more));
 
   out.push(pic('toolbox', `Toolbox: ${p.toolbox.map(([l]) => l).join(', ')}`));
 
