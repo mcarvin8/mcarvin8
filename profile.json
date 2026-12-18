@@ -68,6 +68,7 @@
       "repo": "sf-flow-coverage",
       "npm": ["sf-flow-coverage"],
       "vscode": ["mcarvin8.sf-flow-coverage-vscode"],
+      "links": [{ "label": "Docs", "url": "https://mcarvin8.github.io/sf-flow-coverage/" }],
       "line": "Gets Salesforce orgs ready to deploy Flows as active. The VS Code extension shows which Flows each Apex test covers, right above the test.",
       "chips": [["Salesforce CLI", "sf"], ["Flows", "sf"], ["TypeScript", "ts"]]
     }
