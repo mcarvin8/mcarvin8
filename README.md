@@ -19,7 +19,7 @@
 <a href="https://github.com/mcarvin8/sf-flow-coverage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sf-flow-coverage-dark.svg"><img src="assets/project-sf-flow-coverage-light.svg" width="49%" alt="sf-flow-coverage: Gets Salesforce orgs ready to deploy Flows as active. The VS Code extension shows which Flows each Apex test covers, right above the test. v0.18.0, 5,227 downloads in the last 30 days, with a VS Code extension, 1 VS Code install, 1 star."></picture></a>
 </p>
 
-<p align="center"><sub>sf-decomposer · <a href="https://mcarvin8.github.io/sf-decomposer/">Benchmarks ↗</a> &nbsp;|&nbsp; sf-flow-coverage · <a href="https://mcarvin8.github.io/sf-flow-coverage/">Docs ↗</a></sub></p>
+<p align="center"><sub>sf-decomposer · <a href="https://mcarvin8.github.io/sf-decomposer/">Docs ↗</a> · <a href="https://mcarvin8.github.io/sf-decomposer/benchmarks/">Benchmarks ↗</a> &nbsp;|&nbsp; sf-flow-coverage · <a href="https://mcarvin8.github.io/sf-flow-coverage/">Docs ↗</a></sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-more-dark.svg"><img src="assets/label-more-light.svg" width="100%" alt="More projects"></picture>
 

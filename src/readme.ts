@@ -14,7 +14,9 @@ const link = (url: string, inner: string, title?: string) =>
 // The cards are images, so each is one link to its repo. A project's other pages (docs, benchmarks) go in a
 // line of plain links under its group of cards instead.
 const pageLinks = (entries: Listing[]): string[] => {
-  const items = entries.flatMap((e) => (e.links ?? []).map((l) => `${esc(e.repo)} · ${link(l.url, `${esc(l.label)} ↗`)}`));
+  const items = entries
+    .filter((e) => (e.links ?? []).length > 0)
+    .map((e) => [esc(e.repo), ...(e.links ?? []).map((l) => link(l.url, `${esc(l.label)} ↗`))].join(' · '));
   return items.length > 0 ? [`<p align="center"><sub>${items.join(' &nbsp;|&nbsp; ')}</sub></p>`] : [];
 };
 

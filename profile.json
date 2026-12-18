@@ -44,7 +44,10 @@
       "id": "sf-decomposer",
       "repo": "sf-decomposer",
       "npm": ["sf-decomposer"],
-      "links": [{ "label": "Benchmarks", "url": "https://mcarvin8.github.io/sf-decomposer/" }],
+      "links": [
+        { "label": "Docs", "url": "https://mcarvin8.github.io/sf-decomposer/" },
+        { "label": "Benchmarks", "url": "https://mcarvin8.github.io/sf-decomposer/benchmarks/" }
+      ],
       "line": "Splits big Salesforce metadata files into small, diff-friendly files and rebuilds them to deploy. Powered by the config-disassembler Rust crate.",
       "chips": [["Salesforce CLI", "sf"], ["TypeScript", "ts"]]
     },
