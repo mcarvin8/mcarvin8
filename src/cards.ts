@@ -293,7 +293,8 @@ export const TW = 272;
 const LANG_TONE: Record<string, string> = { TypeScript: 'ts', JavaScript: 'node', Rust: 'rust', Python: 'py', Shell: 'bash' };
 
 /** `isNew`: the repo is under NEW_DAYS old. `vscode`: it also ships a VS Code extension. */
-export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; vscode: boolean; ps: ProjectStats };
+/** `ships`: extra ways it's published, shown next to the language ("CLI + VS Code", "crate + npm"). */
+export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; ships: string; ps: ProjectStats };
 
 const NEW_DAYS = 30;
 
@@ -305,7 +306,7 @@ export function tileInfo(m: Profile['more'][number], d: Data): TileInfo {
     description: meta?.description ?? '',
     language: meta?.language ?? null,
     isNew: age < NEW_DAYS,
-    vscode: !!m.vscode?.length,
+    ships: m.vscode?.length ? 'CLI + VS Code' : m.crates?.length && m.npm?.length ? 'crate + npm' : '',
     ps: projectStats(m, d),
   };
 }
@@ -328,7 +329,7 @@ export function tile(name: ThemeName, info: TileInfo): string {
   body += text(pad, 32, info.name, { size: Math.round(nameSize * 10) / 10, fill: t.fg, weight: 700 });
   if (info.language) {
     const tone = t.tones[LANG_TONE[info.language] ?? 'muted'] ?? t.muted;
-    body += `<circle cx="${pad + 4}" cy="47" r="4" fill="${tone}"/>` + text(pad + 13, 51, info.vscode ? `${info.language} · CLI + VS Code` : info.language, { size: 11, fill: t.muted, mono: true });
+    body += `<circle cx="${pad + 4}" cy="47" r="4" fill="${tone}"/>` + text(pad + 13, 51, info.ships ? `${info.language} · ${info.ships}` : info.language, { size: 11, fill: t.muted, mono: true });
   }
 
   wrap(info.description, TW - pad * 2, 12.5, 3).forEach((l, i) => {
