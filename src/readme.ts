@@ -1,7 +1,7 @@
 // Writes README.md: the drawn cards as <picture> tags that follow the viewer's light or dark theme,
 // with plain Markdown for the parts that need clickable links.
 import type { Data } from './fetch.js';
-import type { Profile } from './profile.js';
+import type { Listing, Profile } from './profile.js';
 import { longFacts, ossAlt, prLabel, projectStats, statsTiles, summarize, tileAlt, tileInfo } from './cards.js';
 import { esc } from './svg.js';
 
@@ -10,6 +10,17 @@ const pic = (file: string, alt: string, attrs = 'width="100%"') =>
 
 const link = (url: string, inner: string, title?: string) =>
   `<a href="${esc(url)}"${title ? ` title="${esc(title)}"` : ''}>${inner}</a>`;
+
+const nameOf = (l: Listing) => ('id' in l ? String(l.id) : l.repo);
+const extLinks = (ls: Listing[]) =>
+  ls.flatMap((l) => (l.vscode ?? []).map((id) => link(`https://marketplace.visualstudio.com/items?itemName=${id}`, nameOf(l))));
+const docLinks = (ls: Listing[]) => ls.flatMap((l) => (l.docs ? [link(l.docs, nameOf(l))] : []));
+
+/** One centered line like "Docs: a · b   ·   VS Code extensions: c", skipping empty groups; '' when all are empty. */
+function linkLine(groups: [label: string, links: string[]][]): string {
+  const parts = groups.filter(([, ls]) => ls.length).map(([label, ls]) => `${label}: ${ls.join(' · ')}`);
+  return parts.length ? `<p align="center"><sub>${parts.join(' &nbsp;·&nbsp; ')}</sub></p>` : '';
+}
 
 export function readme(p: Profile, d: Data): string {
   const s = summarize(d);
@@ -30,23 +41,22 @@ export function readme(p: Profile, d: Data): string {
     `<p align="center">\n${p.featured
       .map((f) => {
         const ps = projectStats(f, d);
-        // A card links to the project's docs site when it has one, otherwise to its repo.
-        return link(f.docs ?? `${gh}/${f.repo}`, pic(`project-${f.id}`, `${f.id}: ${f.line} ${longFacts(ps).join(', ')}.`, 'width="49%"'));
+        return link(`${gh}/${f.repo}`, pic(`project-${f.id}`, `${f.id}: ${f.line} ${longFacts(ps).join(', ')}.`, 'width="49%"'));
       })
       .join('\n')}\n</p>`,
   );
+  const featuredLinks = linkLine([['Docs', docLinks(p.featured)], ['VS Code extensions', extLinks(p.featured)]]);
+  if (featuredLinks) out.push(featuredLinks);
 
   out.push(pic('label-more', 'More projects'));
   out.push(
     `<p align="center">\n${p.more
-      .map((m) => link(m.docs ?? `${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
+      .map((m) => link(`${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
       .join('\n')}\n</p>`,
   );
-  // A tile can only link one place, so link the VS Code extensions it mentions underneath.
-  const extensions = p.more.flatMap((m) =>
-    (m.vscode ?? []).map((id) => link(`https://marketplace.visualstudio.com/items?itemName=${id}`, `${m.repo} for VS Code`)),
-  );
-  if (extensions.length) out.push(`<p align="center"><sub>VS Code extensions: ${extensions.join(' · ')}</sub></p>`);
+  // A card or tile is one image with one link (its repo), so docs sites and VS Code extensions get text links underneath.
+  const moreLinks = linkLine([['Docs', docLinks(p.more)], ['VS Code extensions', extLinks(p.more)]]);
+  if (moreLinks) out.push(moreLinks);
 
   out.push(pic('toolbox', `Toolbox: ${p.toolbox.map(([l]) => l).join(', ')}`));
 

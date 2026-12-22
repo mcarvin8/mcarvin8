@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 
 export type Tag = [label: string, tone: string];
 
-/** A repo of mine and the registries it publishes to. `docker` names are Docker Hub repos (owner/name); `vscode` names are Marketplace IDs (publisher.extension). `docs` is the project's docs site: its card links there instead of to the repo, and shows a "docs" chip. */
+/** A repo of mine and the registries it publishes to. `docker` names are Docker Hub repos (owner/name); `vscode` names are Marketplace IDs (publisher.extension). `docs` is the project's docs site, linked in a line under its grid (cards themselves link to the repo). */
 export type Listing = { repo: string; npm?: string[]; crates?: string[]; pypi?: string[]; docker?: string[]; vscode?: string[]; docs?: string };
 
 export type Featured = Listing & { id: string; line: string; chips: Tag[] };
