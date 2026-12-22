@@ -302,6 +302,12 @@ const LANG_TONE: Record<string, string> = { TypeScript: 'ts', JavaScript: 'node'
 
 /** `isNew`: the repo is under NEW_DAYS old. `vscode`: it also ships a VS Code extension. */
 /** `ships`: extra ways it's published, shown next to the language ("CLI + VS Code", "crate + npm"). */
+/** "crate + npm + VS Code" for a Rust crate with bindings and an extension; "CLI + VS Code" for an npm CLI with one. */
+function shipsLabel(m: Listing): string {
+  if (m.crates?.length && m.npm?.length) return m.vscode?.length ? 'crate + npm + VS Code' : 'crate + npm';
+  return m.vscode?.length ? 'CLI + VS Code' : '';
+}
+
 export type TileInfo = { name: string; description: string; language: string | null; isNew: boolean; ships: string; docs: boolean; ps: ProjectStats };
 
 const NEW_DAYS = 30;
@@ -314,7 +320,7 @@ export function tileInfo(m: Profile['more'][number], d: Data): TileInfo {
     description: meta?.description ?? '',
     language: meta?.language ?? null,
     isNew: age < NEW_DAYS,
-    ships: m.vscode?.length ? 'CLI + VS Code' : m.crates?.length && m.npm?.length ? 'crate + npm' : '',
+    ships: shipsLabel(m),
     docs: Boolean(m.docs),
     ps: projectStats(m, d),
   };

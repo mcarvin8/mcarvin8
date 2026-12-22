@@ -42,6 +42,11 @@ export function readme(p: Profile, d: Data): string {
       .map((m) => link(m.docs ?? `${gh}/${m.repo}`, pic(`tile-${m.repo}`, tileAlt(tileInfo(m, d)), 'width="32%"')))
       .join('\n')}\n</p>`,
   );
+  // A tile can only link one place, so link the VS Code extensions it mentions underneath.
+  const extensions = p.more.flatMap((m) =>
+    (m.vscode ?? []).map((id) => link(`https://marketplace.visualstudio.com/items?itemName=${id}`, `${m.repo} for VS Code`)),
+  );
+  if (extensions.length) out.push(`<p align="center"><sub>VS Code extensions: ${extensions.join(' · ')}</sub></p>`);
 
   out.push(pic('toolbox', `Toolbox: ${p.toolbox.map(([l]) => l).join(', ')}`));
 
