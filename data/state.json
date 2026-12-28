@@ -1,12 +1,12 @@
 {
  "fetched": {
-  "github": "2026-12-27T10:30:22.643Z",
-  "npm": "2026-12-27T10:30:22.643Z",
-  "crates": "2026-12-27T10:30:22.643Z",
-  "oss": "2026-12-27T10:30:22.643Z",
-  "pypi": "2026-12-27T10:30:22.643Z",
-  "docker": "2026-12-27T10:30:22.643Z",
-  "vscode": "2026-12-27T10:30:22.643Z"
+  "github": "2026-12-28T11:52:33.111Z",
+  "npm": "2026-12-28T11:52:33.111Z",
+  "crates": "2026-12-28T11:52:33.111Z",
+  "oss": "2026-12-28T11:52:33.111Z",
+  "pypi": "2026-12-28T11:52:33.111Z",
+  "docker": "2026-12-28T11:52:33.111Z",
+  "vscode": "2026-12-28T11:52:33.111Z"
  },
  "github": {
   "followers": 14,
@@ -298,7 +298,7 @@
     "createdAt": "2023-06-20T15:38:23Z"
    }
   },
-  "total": 4038,
+  "total": 4045,
   "days": [
    {
     "date": "2025-12-28",
@@ -1758,6 +1758,10 @@
    },
    {
     "date": "2026-12-27",
+    "count": 12
+   },
+   {
+    "date": "2026-12-28",
     "count": 0
    }
   ]
@@ -1766,168 +1770,168 @@
   {
    "name": "apex-code-coverage-transformer",
    "version": "5.2.1",
-   "month": 18861,
-   "year": 215482,
+   "month": 18386,
+   "year": 215555,
    "weekly": [
-    5278,
-    5404,
-    4734,
-    5347,
-    4852,
-    4658,
-    4429,
-    4026,
-    4848,
-    5819,
-    4987,
-    2592
+    5145,
+    5440,
+    4745,
+    5320,
+    4901,
+    4610,
+    4396,
+    4015,
+    5303,
+    5433,
+    4942,
+    2597
    ]
   },
   {
    "name": "sf-decomposer",
    "version": "8.4.0",
-   "month": 6848,
-   "year": 32169,
+   "month": 6652,
+   "year": 32336,
    "weekly": [
-    359,
-    288,
-    293,
-    608,
-    1928,
-    2586,
-    995,
-    1120,
-    2227,
-    1170,
-    1970,
-    1006
+    352,
+    285,
+    290,
+    612,
+    2366,
+    2189,
+    1028,
+    1227,
+    2097,
+    1345,
+    1962,
+    940
    ]
   },
   {
    "name": "config-disassembler",
    "version": "5.0.3",
-   "month": 5152,
-   "year": 22086,
+   "month": 4958,
+   "year": 22159,
    "weekly": [
-    305,
-    270,
-    122,
-    329,
-    1861,
-    1622,
-    2637,
-    1234,
-    1187,
-    850,
-    974,
-    1728
+    286,
+    278,
+    124,
+    348,
+    2166,
+    1316,
+    2748,
+    1278,
+    1103,
+    813,
+    1193,
+    1519
    ]
   },
   {
    "name": "sf-package-combiner",
    "version": "4.4.0",
-   "month": 1879,
-   "year": 19028,
+   "month": 1872,
+   "year": 19046,
    "weekly": [
-    386,
-    315,
+    387,
+    310,
     381,
-    331,
-    225,
-    771,
-    426,
-    461,
-    505,
-    311,
+    337,
+    233,
     755,
-    249
+    462,
+    438,
+    500,
+    366,
+    692,
+    285
    ]
   },
   {
    "name": "apex-tests-git-delta",
    "version": "5.4.0",
-   "month": 1194,
-   "year": 12412,
+   "month": 1193,
+   "year": 12431,
    "weekly": [
-    298,
-    237,
-    174,
-    207,
-    166,
-    196,
-    116,
-    211,
-    257,
-    291,
-    521,
-    104
+    260,
+    232,
+    176,
+    210,
+    178,
+    181,
+    156,
+    168,
+    256,
+    336,
+    480,
+    116
    ]
   },
   {
    "name": "@mcarvin/smart-diff",
    "version": "6.12.0",
-   "month": 2068,
-   "year": 11911,
+   "month": 2140,
+   "year": 12001,
    "weekly": [
-    76,
-    336,
-    155,
-    157,
-    520,
-    1050,
-    520,
-    171,
-    339,
-    208,
-    1279,
-    206
+    90,
+    393,
+    93,
+    158,
+    526,
+    1189,
+    385,
+    212,
+    290,
+    205,
+    1285,
+    278
    ]
   },
   {
    "name": "sf-git-ai-meta-insights",
    "version": "5.8.0",
-   "month": 690,
-   "year": 7053,
+   "month": 681,
+   "year": 7080,
    "weekly": [
-    47,
-    55,
-    487,
-    104,
-    295,
-    162,
-    365,
-    94,
-    157,
-    92,
-    327,
-    72
+    50,
+    433,
+    118,
+    96,
+    303,
+    250,
+    283,
+    78,
+    167,
+    83,
+    326,
+    96
    ]
   },
   {
    "name": "sf-package-list",
    "version": "3.4.0",
-   "month": 773,
-   "year": 6166,
+   "month": 779,
+   "year": 6190,
    "weekly": [
-    87,
-    47,
-    58,
-    11,
-    54,
-    599,
-    39,
-    87,
-    189,
-    134,
-    341,
-    83
+    77,
+    50,
+    52,
+    15,
+    53,
+    601,
+    37,
+    88,
+    187,
+    168,
+    312,
+    102
    ]
   },
   {
    "name": "sf-flow-coverage",
    "version": "0.18.1",
-   "month": 2905,
-   "year": 5626,
+   "month": 2899,
+   "year": 5654,
    "weekly": [
     0,
     0,
@@ -1935,79 +1939,79 @@
     0,
     0,
     0,
-    1140,
-    1639,
-    978,
-    80,
-    1434,
-    355
+    1513,
+    1301,
+    945,
+    1102,
+    437,
+    356
    ]
   },
   {
    "name": "@mcarvin/gitlab-llm-kit",
    "version": "4.1.0",
-   "month": 803,
-   "year": 5589,
+   "month": 840,
+   "year": 5635,
    "weekly": [
-    55,
-    95,
-    102,
-    135,
-    108,
-    154,
-    216,
-    120,
-    173,
-    146,
-    310,
-    147
+    61,
+    103,
+    82,
+    144,
+    109,
+    213,
+    145,
+    147,
+    152,
+    165,
+    288,
+    183
    ]
   },
   {
    "name": "sf-cat",
    "version": "2.1.2",
-   "month": 362,
-   "year": 3197,
+   "month": 378,
+   "year": 3216,
    "weekly": [
-    24,
-    22,
-    19,
+    20,
+    25,
     17,
-    26,
-    18,
-    16,
-    34,
-    87,
-    44,
-    168,
-    59
+    19,
+    24,
+    23,
+    27,
+    19,
+    86,
+    45,
+    170,
+    74
    ]
   },
   {
    "name": "@mcarvin/3dx",
    "version": "1.5.1",
-   "month": 318,
-   "year": 3179,
+   "month": 325,
+   "year": 3195,
    "weekly": [
-    29,
-    14,
-    21,
     28,
+    18,
+    19,
+    26,
     23,
     68,
-    14,
-    46,
-    75,
+    19,
+    44,
+    71,
     66,
-    136,
-    30
+    140,
+    42
    ]
   },
   {
    "name": "@mcarvin/aplint",
    "version": "0.5.3",
-   "month": 2062,
-   "year": 2062,
+   "month": 2094,
+   "year": 2094,
    "weekly": [
     0,
     0,
@@ -2019,15 +2023,15 @@
     0,
     0,
     0,
-    804,
-    1258
+    833,
+    1261
    ]
   },
   {
    "name": "sf-clean-retrieve",
    "version": "0.2.0",
-   "month": 803,
-   "year": 803,
+   "month": 812,
+   "year": 812,
    "weekly": [
     0,
     0,
@@ -2038,9 +2042,9 @@
     0,
     0,
     0,
-    498,
-    75,
-    230
+    514,
+    61,
+    237
    ]
   }
  ],
@@ -2049,17 +2053,17 @@
    "name": "config-disassembler",
    "version": "0.12.4",
    "downloads": 2499,
-   "month": 51,
+   "month": 50,
    "weekly": [
     34,
     38,
-    1,
+    2,
     29,
-    205,
-    231,
+    262,
+    173,
     241,
-    5,
-    12,
+    6,
+    11,
     5,
     13,
     20
@@ -2088,8 +2092,8 @@
   {
    "name": "aplint",
    "version": "0.10.4",
-   "downloads": 318,
-   "month": 318,
+   "downloads": 324,
+   "month": 324,
    "weekly": [
     0,
     0,
@@ -2102,11 +2106,11 @@
     0,
     0,
     154,
-    164
+    170
    ]
   }
  ],
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "oss": [
   {
    "repo": "forcedotcom/source-deploy-retrieve",
@@ -2117,20 +2121,20 @@
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
     "version": "13.20.0",
-    "month": 2132412,
+    "month": 2090546,
     "weekly": [
-     792355,
-     816143,
-     822023,
-     850992,
-     719127,
-     497459,
-     546073,
-     503666,
-     564469,
-     548411,
-     549479,
-     375746
+     794759,
+     818185,
+     820523,
+     854457,
+     701554,
+     497828,
+     547795,
+     503369,
+     568147,
+     545347,
+     547538,
+     374951
     ]
    }
   },
@@ -2143,20 +2147,20 @@
    "npm": {
     "name": "@salesforce/plugin-deploy-retrieve",
     "version": "4.4.16",
-    "month": 858447,
+    "month": 844004,
     "weekly": [
-     488592,
-     510025,
-     517834,
-     531335,
-     400902,
-     217268,
-     231240,
-     204155,
-     226526,
-     215485,
-     217495,
-     157616
+     491248,
+     510993,
+     518400,
+     533286,
+     383584,
+     218310,
+     231586,
+     203089,
+     227152,
+     214534,
+     216685,
+     157943
     ]
    }
   },
@@ -2169,20 +2173,20 @@
    "npm": {
     "name": "sfdx-git-delta",
     "version": "6.45.1",
-    "month": 791060,
+    "month": 769145,
     "weekly": [
-     187928,
-     194077,
-     190205,
-     198226,
-     196198,
-     181762,
-     208108,
-     186750,
-     210022,
-     211094,
-     217339,
-     123191
+     188261,
+     193983,
+     190138,
+     198164,
+     196282,
+     182394,
+     208050,
+     186298,
+     211559,
+     210887,
+     215443,
+     122698
     ]
    }
   },
@@ -2195,20 +2199,20 @@
    "npm": {
     "name": "sf-git-merge-driver",
     "version": "2.2.0",
-    "month": 5815,
+    "month": 5926,
     "weekly": [
-     812,
-     575,
-     1244,
-     1402,
-     1354,
-     1228,
-     1193,
-     1190,
-     1802,
-     908,
-     2016,
-     771
+     795,
+     643,
+     1210,
+     1358,
+     1401,
+     1257,
+     1189,
+     1147,
+     1828,
+     1124,
+     1770,
+     1115
     ]
    }
   },
@@ -2216,25 +2220,25 @@
    "repo": "hardisgroupcom/sfdx-hardis",
    "description": "French-army-knife Toolbox for Salesforce. Orchestrates base commands and assist users with interactive wizards to make much more than native Salesforce CLI + Allows you to define a complete CI/CD Pipeline and Schedule a daily Metadata backup & monitoring of your orgs + AI-enhanced org Documentation",
    "avatar": "data:image/png;base64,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",
-   "stars": 449,
+   "stars": 450,
    "prs": 13,
    "npm": {
     "name": "sfdx-hardis",
-    "version": "8.30.0",
-    "month": 70545,
+    "version": "8.31.0",
+    "month": 69899,
     "weekly": [
-     12347,
-     13355,
-     10993,
-     10094,
-     8236,
-     10192,
-     13843,
-     17855,
-     19255,
-     15365,
-     20826,
-     11348
+     12837,
+     13439,
+     10080,
+     9871,
+     9459,
+     9349,
+     13752,
+     18039,
+     19640,
+     15111,
+     20428,
+     11986
     ]
    }
   },
@@ -2247,20 +2251,20 @@
    "npm": {
     "name": "apextestlist",
     "version": "1.17.4",
-    "month": 7969,
+    "month": 7865,
     "weekly": [
-     2065,
-     1808,
-     2056,
-     1883,
-     1905,
-     1456,
-     1855,
-     2230,
-     1913,
-     2080,
-     2498,
-     1122
+     2165,
+     1650,
+     2029,
+     1924,
+     1929,
+     1417,
+     1906,
+     2197,
+     2110,
+     1917,
+     2465,
+     1277
     ]
    }
   }
@@ -2269,20 +2273,20 @@
   {
    "name": "sfmon",
    "version": "5.0.0",
-   "month": 1118,
+   "month": 1132,
    "weekly": [
-    283,
-    43,
-    12,
+    288,
+    40,
+    11,
     5,
     342,
     61,
-    18,
+    19,
+    20,
+    53,
     22,
-    52,
-    21,
-    428,
-    601
+    486,
+    563
    ]
   }
  ],
