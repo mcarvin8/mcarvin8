@@ -1,17 +1,17 @@
 {
  "fetched": {
-  "github": "2026-12-28T11:52:33.111Z",
-  "npm": "2026-12-28T11:52:33.111Z",
-  "crates": "2026-12-28T11:52:33.111Z",
-  "oss": "2026-12-28T11:52:33.111Z",
-  "pypi": "2026-12-28T11:52:33.111Z",
-  "docker": "2026-12-28T11:52:33.111Z",
-  "vscode": "2026-12-28T11:52:33.111Z"
+  "github": "2026-12-28T23:17:50.007Z",
+  "npm": "2026-12-28T23:17:50.007Z",
+  "crates": "2026-12-28T23:17:50.007Z",
+  "oss": "2026-12-28T23:17:50.007Z",
+  "pypi": "2026-12-28T23:17:50.007Z",
+  "docker": "2026-12-28T23:17:50.007Z",
+  "vscode": "2026-12-28T23:17:50.007Z"
  },
  "github": {
   "followers": 14,
-  "publicRepos": 47,
-  "stars": 88,
+  "publicRepos": 48,
+  "stars": 89,
   "starsByRepo": {
    "sf-decomposer": 25,
    "apex-code-coverage-transformer": 23,
@@ -23,6 +23,7 @@
    "sfmon": 2,
    "apex-tests-git-delta": 2,
    "sf-gitlab-cicd-template": 2,
+   "aplint-action": 1,
    "sf-flow-coverage-sandbox": 1,
    "aplint-sandbox": 1,
    "aplint-vscode": 1,
@@ -111,6 +112,11 @@
     "description": "GitLab CI/CD template for Salesforce — incremental metadata deployments, sandbox management, static analysis, using the Salesforce CLI, plugins, and shell scripts.",
     "language": "Shell",
     "createdAt": "2023-06-20T15:37:59Z"
+   },
+   "aplint-action": {
+    "description": "Run the native aplint Salesforce linter in GitHub Actions",
+    "language": "TypeScript",
+    "createdAt": "2026-12-28T21:10:57Z"
    },
    "sf-flow-coverage-sandbox": {
     "description": "Demo Salesforce DX project and scratch org scripts for sf-flow-coverage and its VS Code extension",
@@ -298,7 +304,7 @@
     "createdAt": "2023-06-20T15:38:23Z"
    }
   },
-  "total": 4045,
+  "total": 4113,
   "days": [
    {
     "date": "2025-12-28",
@@ -1762,7 +1768,7 @@
    },
    {
     "date": "2026-12-28",
-    "count": 0
+    "count": 68
    }
   ]
  },
@@ -2009,7 +2015,7 @@
   },
   {
    "name": "@mcarvin/aplint",
-   "version": "0.5.3",
+   "version": "0.6.0",
    "month": 2094,
    "year": 2094,
    "weekly": [
@@ -2052,7 +2058,7 @@
   {
    "name": "config-disassembler",
    "version": "0.12.4",
-   "downloads": 2499,
+   "downloads": 2500,
    "month": 50,
    "weekly": [
     34,
@@ -2091,8 +2097,8 @@
   },
   {
    "name": "aplint",
-   "version": "0.10.4",
-   "downloads": 324,
+   "version": "0.10.5",
+   "downloads": 351,
    "month": 324,
    "weekly": [
     0,
@@ -2120,7 +2126,7 @@
    "prs": 1,
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
-    "version": "13.20.0",
+    "version": "13.20.1",
     "month": 2090546,
     "weekly": [
      794759,
@@ -2272,7 +2278,7 @@
  "pypi": [
   {
    "name": "sfmon",
-   "version": "5.0.0",
+   "version": "7.1.0",
    "month": 1132,
    "weekly": [
     288,
@@ -2293,7 +2299,7 @@
  "docker": [
   {
    "name": "mcarvin8/sfmon",
-   "pulls": 5535
+   "pulls": 6000
   }
  ],
  "vscode": [
@@ -2304,12 +2310,12 @@
   },
   {
    "id": "mcarvin8.sf-clean-retrieve-vscode",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "installs": 4
   },
   {
    "id": "mcarvin8.aplint-vscode",
-   "version": "0.2.1",
+   "version": "0.3.0",
    "installs": 1
   }
  ]
