@@ -1,17 +1,17 @@
 {
  "fetched": {
-  "github": "2026-12-29T11:19:39.912Z",
-  "npm": "2026-12-29T11:19:39.912Z",
-  "crates": "2026-12-29T11:19:39.912Z",
-  "oss": "2026-12-29T11:19:39.912Z",
-  "pypi": "2026-12-29T11:19:39.912Z",
-  "docker": "2026-12-29T11:19:39.912Z",
-  "vscode": "2026-12-29T11:19:39.912Z"
+  "github": "2026-12-30T10:56:24.181Z",
+  "npm": "2026-12-30T10:56:24.181Z",
+  "crates": "2026-12-30T10:56:24.181Z",
+  "oss": "2026-12-30T10:56:24.181Z",
+  "pypi": "2026-12-30T10:56:24.181Z",
+  "docker": "2026-12-30T10:56:24.181Z",
+  "vscode": "2026-12-30T10:56:24.181Z"
  },
  "github": {
   "followers": 14,
   "publicRepos": 48,
-  "stars": 89,
+  "stars": 90,
   "starsByRepo": {
    "sf-decomposer": 25,
    "apex-code-coverage-transformer": 23,
@@ -30,6 +30,7 @@
    "aplint-node": 1,
    "aplint": 1,
    "sf-flow-coverage-vscode": 1,
+   "sf-clean-retrieve": 1,
    "mcarvin8": 1,
    "3dx": 1,
    "config-disassembler-node": 1,
@@ -44,7 +45,6 @@
    "gitlab-rest-api-scripts": 1,
    "apex-tests-git-delta-python": 1,
    "sf-clean-retrieve-vscode": 0,
-   "sf-clean-retrieve": 0,
    "mcarvin8.github.io": 0,
    "biome-win-arm64-segfault": 0,
    "config-disassembler": 0,
@@ -135,7 +135,7 @@
    },
    "aplint-node": {
     "description": "A fast Salesforce linter with a standalone CLI and native Node.js bindings.",
-    "language": "Python",
+    "language": "TypeScript",
     "createdAt": "2026-12-17T14:28:59Z"
    },
    "aplint": {
@@ -147,6 +147,11 @@
     "description": "Get your Salesforce org ready to deploy Flows as active from VS code.",
     "language": "TypeScript",
     "createdAt": "2026-12-13T15:21:04Z"
+   },
+   "sf-clean-retrieve": {
+    "description": "Retrieves Salesforce metadata without leaving stale files behind.",
+    "language": "TypeScript",
+    "createdAt": "2026-12-11T14:11:02Z"
    },
    "mcarvin8": {
     "description": "",
@@ -217,11 +222,6 @@
     "description": "Right-click clean retrieve for Salesforce metadata in VS Code, powered by the sf-clean-retrieve CLI plugin.",
     "language": "TypeScript",
     "createdAt": "2026-12-11T15:42:57Z"
-   },
-   "sf-clean-retrieve": {
-    "description": "Retrieves Salesforce metadata without leaving stale files behind. Removes renamed or deleted files from Experience Bundles, LWC, Aura and static resources, and optionally deletes whole components the org no longer has.",
-    "language": "TypeScript",
-    "createdAt": "2026-12-11T14:11:02Z"
    },
    "mcarvin8.github.io": {
     "description": "",
@@ -304,7 +304,7 @@
     "createdAt": "2023-06-20T15:38:23Z"
    }
   },
-  "total": 4119,
+  "total": 4201,
   "days": [
    {
     "date": "2025-12-28",
@@ -1772,6 +1772,10 @@
    },
    {
     "date": "2026-12-29",
+    "count": 82
+   },
+   {
+    "date": "2026-12-30",
     "count": 0
    }
   ]
@@ -1780,248 +1784,248 @@
   {
    "name": "apex-code-coverage-transformer",
    "version": "5.2.1",
-   "month": 18922,
-   "year": 216101,
+   "month": 19361,
+   "year": 216353,
    "weekly": [
-    5047,
-    5341,
-    4837,
-    5081,
-    5270,
-    4475,
-    4161,
-    4175,
-    5220,
-    5988,
-    4371,
-    2439
+    5111,
+    5132,
+    5043,
+    5029,
+    5002,
+    4726,
+    4168,
+    4122,
+    5467,
+    5788,
+    4111,
+    2171
    ]
   },
   {
    "name": "sf-decomposer",
    "version": "8.5.0",
-   "month": 6677,
-   "year": 32465,
+   "month": 7259,
+   "year": 33244,
    "weekly": [
-    287,
-    443,
+    359,
     312,
-    591,
-    2574,
-    1934,
-    952,
-    1328,
-    2152,
-    2074,
-    1063,
-    1035
+    313,
+    747,
+    2613,
+    1958,
+    787,
+    1481,
+    2058,
+    2131,
+    899,
+    1779
    ]
   },
   {
    "name": "config-disassembler",
    "version": "5.0.3",
-   "month": 4926,
-   "year": 22273,
+   "month": 5013,
+   "year": 22544,
    "weekly": [
-    231,
-    302,
-    123,
-    608,
-    1975,
-    1353,
-    2692,
-    1409,
-    1069,
-    928,
-    1045,
-    1490
+    241,
+    278,
+    126,
+    812,
+    1971,
+    2596,
+    1352,
+    1573,
+    876,
+    932,
+    1123,
+    1593
    ]
   },
   {
    "name": "sf-package-combiner",
    "version": "4.4.0",
-   "month": 1912,
-   "year": 19092,
+   "month": 1943,
+   "year": 19088,
    "weekly": [
-    352,
-    331,
-    375,
-    299,
-    395,
-    658,
-    418,
-    414,
-    507,
-    610,
-    458,
-    291
+    343,
+    292,
+    408,
+    275,
+    754,
+    328,
+    489,
+    290,
+    552,
+    619,
+    461,
+    272
    ]
   },
   {
    "name": "apex-tests-git-delta",
    "version": "5.4.0",
-   "month": 1231,
-   "year": 12469,
+   "month": 1247,
+   "year": 12489,
    "weekly": [
-    224,
-    223,
-    171,
-    208,
-    171,
-    179,
-    179,
-    138,
-    272,
-    530,
-    265,
-    149
+    222,
+    214,
+    177,
+    193,
+    183,
+    173,
+    170,
+    146,
+    266,
+    537,
+    244,
+    166
    ]
   },
   {
    "name": "@mcarvin/smart-diff",
    "version": "6.12.0",
-   "month": 2176,
-   "year": 12055,
+   "month": 2186,
+   "year": 12129,
    "weekly": [
-    64,
-    398,
-    102,
-    327,
-    355,
-    1422,
-    151,
-    246,
-    250,
-    393,
-    1115,
-    302
+    49,
+    410,
+    109,
+    335,
+    341,
+    1428,
+    192,
+    195,
+    254,
+    395,
+    1118,
+    355
    ]
   },
   {
    "name": "sf-git-ai-meta-insights",
    "version": "5.8.0",
-   "month": 727,
-   "year": 7132,
+   "month": 760,
+   "year": 7168,
    "weekly": [
-    48,
-    445,
-    103,
-    236,
-    183,
-    412,
-    103,
-    72,
-    173,
-    224,
-    179,
-    145
+    36,
+    468,
+    90,
+    274,
+    142,
+    428,
+    92,
+    62,
+    172,
+    223,
+    181,
+    176
    ]
   },
   {
    "name": "sf-package-list",
    "version": "3.4.0",
-   "month": 792,
-   "year": 6209,
+   "month": 807,
+   "year": 6223,
    "weekly": [
-    73,
-    52,
-    46,
-    16,
-    218,
-    440,
-    67,
     60,
-    183,
-    302,
-    173,
-    121
-   ]
-  },
-  {
-   "name": "sf-flow-coverage",
-   "version": "0.18.1",
-   "month": 2904,
-   "year": 5683,
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2448,
-    905,
-    418,
-    1299,
-    236,
-    377
+    51,
+    45,
+    26,
+    555,
+    102,
+    60,
+    65,
+    177,
+    299,
+    175,
+    138
    ]
   },
   {
    "name": "@mcarvin/gitlab-llm-kit",
    "version": "4.1.0",
-   "month": 867,
-   "year": 5680,
+   "month": 922,
+   "year": 5769,
    "weekly": [
-    71,
-    112,
-    82,
-    128,
-    114,
-    228,
+    67,
+    120,
+    84,
+    125,
+    110,
+    235,
+    155,
+    141,
     144,
-    148,
-    142,
-    245,
-    204,
-    215
+    283,
+    165,
+    286
+   ]
+  },
+  {
+   "name": "sf-flow-coverage",
+   "version": "0.18.1",
+   "month": 2894,
+   "year": 5708,
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2587,
+    995,
+    198,
+    1315,
+    402,
+    211
    ]
   },
   {
    "name": "sf-cat",
    "version": "2.1.2",
-   "month": 388,
-   "year": 3226,
+   "month": 404,
+   "year": 3242,
    "weekly": [
-    17,
-    21,
+    14,
     20,
-    18,
-    25,
-    24,
-    24,
+    20,
+    30,
+    16,
     19,
-    89,
-    121,
+    28,
+    15,
     91,
-    84
+    119,
+    95,
+    98
    ]
   },
   {
    "name": "@mcarvin/3dx",
    "version": "1.5.1",
-   "month": 349,
-   "year": 3221,
+   "month": 354,
+   "year": 3230,
    "weekly": [
-    27,
+    12,
     18,
-    25,
+    23,
     22,
-    21,
-    71,
-    30,
-    43,
-    60,
-    134,
+    45,
+    47,
+    34,
+    41,
+    75,
+    119,
     68,
-    68
+    75
    ]
   },
   {
    "name": "@mcarvin/aplint",
-   "version": "0.6.0",
-   "month": 2279,
-   "year": 2279,
+   "version": "0.9.0",
+   "month": 2485,
+   "year": 2485,
    "weekly": [
     0,
     0,
@@ -2033,15 +2037,15 @@
     0,
     0,
     0,
-    1180,
-    1099
+    1387,
+    1098
    ]
   },
   {
    "name": "sf-clean-retrieve",
    "version": "0.2.0",
-   "month": 820,
-   "year": 820,
+   "month": 822,
+   "year": 822,
    "weekly": [
     0,
     0,
@@ -2052,9 +2056,9 @@
     0,
     0,
     0,
-    545,
-    32,
-    243
+    551,
+    29,
+    242
    ]
   }
  ],
@@ -2062,21 +2066,21 @@
   {
    "name": "config-disassembler",
    "version": "0.12.4",
-   "downloads": 2500,
-   "month": 51,
+   "downloads": 2502,
+   "month": 52,
    "weekly": [
-    22,
-    38,
-    3,
-    40,
-    251,
-    174,
-    239,
-    6,
-    11,
-    6,
-    13,
-    20
+    23,
+    36,
+    5,
+    63,
+    259,
+    301,
+    79,
+    10,
+    8,
+    8,
+    10,
+    22
    ]
   },
   {
@@ -2101,9 +2105,9 @@
   },
   {
    "name": "aplint",
-   "version": "0.10.5",
-   "downloads": 352,
-   "month": 352,
+   "version": "0.13.0",
+   "downloads": 441,
+   "month": 391,
    "weekly": [
     0,
     0,
@@ -2114,13 +2118,13 @@
     0,
     0,
     0,
-    30,
-    185,
-    137
+    67,
+    199,
+    125
    ]
   }
  ],
- "today": "2026-12-29",
+ "today": "2026-12-30",
  "oss": [
   {
    "repo": "forcedotcom/source-deploy-retrieve",
@@ -2131,20 +2135,20 @@
    "npm": {
     "name": "@salesforce/source-deploy-retrieve",
     "version": "13.20.1",
-    "month": 2127097,
+    "month": 2160147,
     "weekly": [
-     788716,
-     834184,
-     830083,
-     849569,
-     633682,
-     512179,
-     552394,
-     500628,
-     567020,
-     547975,
-     529546,
-     356965
+     790569,
+     818911,
+     853307,
+     847744,
+     567893,
+     521487,
+     553825,
+     498468,
+     562977,
+     556589,
+     508138,
+     332444
     ]
    }
   },
@@ -2157,20 +2161,20 @@
    "npm": {
     "name": "@salesforce/plugin-deploy-retrieve",
     "version": "4.4.16",
-    "month": 853145,
+    "month": 864470,
     "weekly": [
-     489632,
-     518346,
-     524823,
-     532026,
-     325633,
-     224742,
-     229665,
-     202955,
-     225043,
-     217308,
-     209791,
-     147857
+     492713,
+     511352,
+     534910,
+     532005,
+     266812,
+     226938,
+     227904,
+     201273,
+     223430,
+     220164,
+     203962,
+     139128
     ]
    }
   },
@@ -2183,20 +2187,20 @@
    "npm": {
     "name": "sfdx-git-delta",
     "version": "6.45.1",
-    "month": 784393,
+    "month": 803419,
     "weekly": [
-     185664,
-     198964,
-     191445,
-     195297,
-     190507,
-     191808,
-     207961,
-     186221,
-     210877,
-     217004,
-     203154,
-     110507
+     187017,
+     192111,
+     199782,
+     194627,
+     187362,
+     198087,
+     206856,
+     184741,
+     210335,
+     222232,
+     191838,
+     100300
     ]
    }
   },
@@ -2209,20 +2213,20 @@
    "npm": {
     "name": "sf-git-merge-driver",
     "version": "2.2.0",
-    "month": 6161,
+    "month": 6376,
     "weekly": [
-     792,
-     691,
-     1256,
-     1470,
-     1250,
-     1267,
-     1367,
-     1007,
-     1789,
-     1963,
-     897,
-     1247
+     806,
+     786,
+     1354,
+     1477,
+     1185,
+     1326,
+     1201,
+     1002,
+     1785,
+     1936,
+     887,
+     1408
     ]
    }
   },
@@ -2234,21 +2238,21 @@
    "prs": 13,
    "npm": {
     "name": "sfdx-hardis",
-    "version": "8.31.0",
-    "month": 71322,
+    "version": "8.32.0",
+    "month": 73069,
     "weekly": [
-     11694,
-     13747,
-     9724,
-     9686,
-     9475,
-     10278,
-     14105,
-     18059,
-     20343,
-     14251,
-     20037,
-     12880
+     11589,
+     13826,
+     9987,
+     8808,
+     9483,
+     11651,
+     14113,
+     18201,
+     20592,
+     19126,
+     14164,
+     13653
     ]
    }
   },
@@ -2261,20 +2265,20 @@
    "npm": {
     "name": "apextestlist",
     "version": "1.17.4",
-    "month": 7988,
+    "month": 8085,
     "weekly": [
-     2011,
-     1762,
-     1963,
-     1900,
-     1876,
-     1692,
-     1841,
-     2020,
-     2209,
-     2305,
-     1999,
-     1165
+     1877,
+     1832,
+     2000,
+     1871,
+     1770,
+     1711,
+     1998,
+     1906,
+     2193,
+     2319,
+     1866,
+     1124
     ]
    }
   }
@@ -2283,19 +2287,19 @@
   {
    "name": "sfmon",
    "version": "7.1.0",
-   "month": 1574,
+   "month": 1620,
    "weekly": [
-    40,
-    37,
-    12,
-    4,
-    358,
-    53,
-    13,
-    34,
+    52,
+    21,
+    8,
+    286,
+    80,
+    51,
+    11,
+    35,
     41,
-    44,
-    660,
+    68,
+    681,
     813
    ]
   }
@@ -2319,7 +2323,7 @@
   },
   {
    "id": "mcarvin8.aplint-vscode",
-   "version": "0.3.0",
+   "version": "0.6.0",
    "installs": 1
   }
  ]
